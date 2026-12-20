@@ -13,7 +13,7 @@ A hand-wired, open-source layering macropad: 6 or 9 keys, optional knob, OLED, w
 ## Description
 The NICE!PAD is a hand-wired macropad built around layers: a layer key (or a push knob) steps through your layers, and the OLED shows which one you're on, by name.
 
-It's a remix of the [Printed Pad](https://protadesigns.com/products/printed-pad) by Prota Designs, rebuilt from scratch to be completely open source: case files, OpenSCAD source and firmware are all on GitHub.
+It's a remix of the [Printed Pad](https://protadesigns.com/products/printed-pad) by Prota Designs, shared with their permission for non-commercial use. Case files, OpenSCAD source and firmware are all on GitHub.
 
 **v2 adds:**
 - 6-key or 9-key (XL) layouts
@@ -100,10 +100,8 @@ Renders are under `cad/<variant>/renders/`.
 Remixed from: **Printed Pad** by Prota Designs – https://protadesigns.com/products/printed-pad (no MakerWorld, Printables or Thingiverse original was found, so credit it in the description rather than through the "Remixed from" link).
 
 ## License
-The GitHub repo is **MIT** for everything (case files, OpenSCAD source, docs and firmware configs), except the QMK firmware sources, which stay **GPL-2.0-or-later** as their headers say. See [LICENSE](../LICENSE).
+The case files and the customizer are **CC BY-NC 4.0**: Prota Designs allowed the remix for non-commercial use only. Firmware, docs and scripts on GitHub are MIT, and the QMK sources stay **GPL-2.0-or-later**. See [LICENSE](../LICENSE).
 
-**MakerWorld setting:** pick **CC BY 4.0** (Creative Commons Attribution), the closest MakerWorld option to MIT: anyone may share, remix and sell, with credit. If the upload form offers MIT itself, pick that instead. Don't use the default "Standard Digital File License", because it restricts remixing and commercial use, which MIT allows.
+**MakerWorld setting:** pick **CC BY-NC 4.0** (Attribution-NonCommercial). Don't pick CC BY or any license that allows commercial use.
 
-Text for the description: *Licensed under MIT (see LICENSE on GitHub). The QMK firmware sources are GPL-2.0-or-later.*
-
-- TODO: the Printed Pad's license is unknown. Prota Designs sells it as a finished product and publishes no case files or license (no GitHub, Printables, MakerWorld or Thingiverse listing found; QMK's `keyboards/printedpad` has firmware only). With no license, the original design is "all rights reserved". This is fine if no Prota geometry was copied into the v2 case (the description says it was rebuilt from scratch), but confirm that, or ask Prota Designs for permission, before publishing under MIT/CC BY.
+Text for the description: *Case files: CC BY-NC 4.0, remixed from the Printed Pad by Prota Designs with their permission, so please don't sell prints. Firmware: MIT (ZMK) and GPL-2.0-or-later (QMK). Details in LICENSE on GitHub.*

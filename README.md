@@ -143,12 +143,14 @@ The source (a ZMK config) is in [`firmware/zmk`](firmware/zmk/).
 I will not include a tutorial for vial.rocks or ZMK Studio. They are their own thing. Layer names on the OLED work the same as in v1, see the [full build guide](https://github.com/Biddai/Nicepad/blob/main/docs/build-guide.md#12-vial-and-layer-names).
 
 # Credits
-- The NICE!PAD is a remix of the [Printed Pad](https://protadesigns.com/products/printed-pad) by Prota Designs.
+- The NICE!PAD is a remix of the [Printed Pad](https://protadesigns.com/products/printed-pad) by Prota Designs, shared with their permission for non-commercial use.
 - v1: [Biddai/Nicepad](https://github.com/Biddai/Nicepad).
 - Firmware built on [QMK](https://qmk.fm), [Vial](https://get.vial.today) and [ZMK](https://zmk.dev).
 
 # License
-**MIT** for everything (case files, OpenSCAD source, docs and firmware configs), except where a file states otherwise. See [LICENSE](LICENSE).
+See [LICENSE](LICENSE) for the details.
 
+- **Case files** ([`cad`](cad/) and the [`scad`](scad/) customizer) are **[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)**. Share and remix them freely with credit, but **don't sell the files or prints made from them**. The case is based on Prota Designs' Printed Pad, and their permission covers non-commercial use only.
+- **Docs and scripts** are **MIT**.
 - The QMK sources in [`firmware/qmk`](firmware/qmk/) are **GPL-2.0-or-later**, as their SPDX headers say, because QMK is GPL. MIT can't relicense GPL-derived code, so those files stay GPL.
 - The ZMK config in [`firmware/zmk`](firmware/zmk/) is MIT, like ZMK itself.

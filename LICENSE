@@ -1,3 +1,37 @@
+NICE!PAD v2 - licensing
+Copyright (c) 2026 Biddai
+
+This repository is under more than one license, by folder:
+
+1. Case files: CC BY-NC 4.0
+   cad/ (STL, STEP, renders) and scad/ (the OpenSCAD customizer and its tools)
+
+   Licensed under the Creative Commons Attribution-NonCommercial 4.0
+   International License: https://creativecommons.org/licenses/by-nc/4.0/
+   Full legal text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+   You may share and remix the case for non-commercial purposes, with credit.
+   You may not sell the files, or prints made from them.
+
+   The case is a remix of the Printed Pad by Prota Designs
+   (https://protadesigns.com/products/printed-pad), used with their
+   permission for non-commercial sharing. Credit both Prota Designs and
+   NICE!PAD when you share it.
+
+2. Firmware, docs and scripts: MIT (text below)
+   firmware/zmk/, docs/, README.md, ready-firmware/wireless/, and the
+   Python tools under cad/tools/ and scad/tools/
+
+3. QMK firmware: GPL-2.0-or-later
+   firmware/qmk/ and ready-firmware/wired/. These sources carry
+   "SPDX-License-Identifier: GPL-2.0-or-later" headers. QMK is GPL, so these
+   files and firmware built from them are GPL, not MIT.
+
+4. firmware/qmk/users/nicepad/fonts/unscii-8.ttf
+   unscii by viznut, public domain (http://viznut.fi/unscii/).
+
+-------------------------------------------------------------------------------
+
 MIT License
 
 Copyright (c) 2026 Biddai
@@ -19,22 +53,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-
-NOTICE
-
-The MIT License above applies to everything in this repository (case files,
-OpenSCAD source, docs and firmware configs) except where a file states
-otherwise:
-
-- firmware/qmk/ - the QMK keyboard, keymap and userspace sources carry
-  "SPDX-License-Identifier: GPL-2.0-or-later" headers. QMK is GPL, so these
-  files, and firmware built from them (ready-firmware/wired/), are licensed
-  under the GNU General Public License v2.0 or later, not MIT.
-- firmware/zmk/ - ZMK is MIT licensed; this config is MIT as above.
-- firmware/qmk/users/nicepad/fonts/unscii-8.ttf - unscii by viznut, public
-  domain (http://viznut.fi/unscii/).
-
-The case is a remix of the Printed Pad by Prota Designs
-(https://protadesigns.com/products/printed-pad).
