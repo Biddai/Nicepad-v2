@@ -1,0 +1,25 @@
+/*
+ * KY-040 rotary encoder (knob variants). The knob's push switch (SW) is wired
+ * like a normal key to D4 and acts as the layer key [0].
+ *   CLK (A) -> D21 / P0.31
+ *   DT  (B) -> D20 / P0.29
+ *   +       -> VCC (3.3V)   GND -> GND
+ * If the knob turns the wrong way, swap the two wires (or swap a-/b-gpios).
+ * A KY-040 has 20 detents and 4 quadrature steps per detent.
+ */
+
+/ {
+    knob: encoder {
+        compatible = "alps,ec11";
+        a-gpios = <&pro_micro 21 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+        b-gpios = <&pro_micro 20 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+        steps = <80>;
+        status = "okay";
+    };
+
+    sensors: sensors {
+        compatible = "zmk,keymap-sensors";
+        sensors = <&knob>;
+        triggers-per-rotation = <20>;
+    };
+};

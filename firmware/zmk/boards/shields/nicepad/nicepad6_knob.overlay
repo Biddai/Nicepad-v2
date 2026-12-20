@@ -1,0 +1,3 @@
+#include "nicepad_common.dtsi"
+#include "nicepad_6key.dtsi"
+#include "nicepad_knob.dtsi"

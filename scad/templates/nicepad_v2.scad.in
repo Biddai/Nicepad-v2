@@ -1,0 +1,117 @@
+// =====================================================================
+//  NICE!PAD v2 - customizable macropad case
+//  6 or 9 keys | rotary knob or not | 0.91" or 0.96" OLED | wired or wireless
+//
+//  Source, firmware and BOM: {{REPO_URL}}
+//
+//  Made for MakerWorld's Parametric Model Maker / Bambu Studio and the
+//  desktop OpenSCAD Customizer. Pick a configuration below, then choose
+//  "All parts" for a full plate or a single part to print it on its own.
+//
+//  The case geometry is embedded as exact meshes exported from the
+//  Fusion 360 master model, so it prints the same as the published STLs.
+//
+//  GENERATED FILE - do not edit by hand.
+//  Edit scad/templates/nicepad_v2.scad.in and re-run scad/tools/stl2scad.py
+//  {{GENERATED_INFO}}
+// =====================================================================
+
+/* [Configuration] */
+
+// Number of keys
+keys = 6; // [6:6 keys - 2 x 3 grid, 9:9 keys - 3 x 3 grid]
+
+// Rotary encoder knob
+knob = false;
+
+// OLED screen size (inch)
+oled = 0.96; // [0.91:0.91 inch - 128 x 32, 0.96:0.96 inch - 128 x 64]
+
+// Wireless (nice!nano + battery + power switch) instead of wired
+wireless = false;
+
+/* [Output] */
+
+// Which part to generate
+part = "all"; // {{PART_OPTIONS}}
+
+// Gap between parts when generating all parts (mm)
+spacing = 5; // [2:1:20]
+
+// MakerWorld fails on layouts larger than about 240 x 235 mm, so 235 is
+// the safe default there; 256 is fine in desktop Bambu Studio (X1/P1/A1).
+// Area used to lay out all parts (mm)
+plate_size = 235; // [180:1:350]
+
+/* [Hidden] */
+
+_variant = str(keys, "k-",
+               knob ? "knob" : "noknob", "-",
+               str(oled) == "0.91" ? "091" : "096", "-",   // number or string
+               wireless ? "wireless" : "wired");
+
+// ---------------------------------------------------------------------
+//  Main
+// ---------------------------------------------------------------------
+
+_parts = nicepad_parts(_variant);
+
+if (len(_parts) == 0) {
+    echo(str("NICE!PAD v2 WARNING: configuration '", _variant,
+             "' is not available. Nothing generated."));
+} else if (part == "all") {
+    nicepad_layout(_parts, spacing, plate_size);
+} else {
+    _sel = [for (p = _parts) if (p[0] == part) p];
+    if (len(_sel) == 0)
+        echo(str("NICE!PAD v2 WARNING: part '", part,
+                 "' does not exist for configuration '", _variant,
+                 "'. Available parts: ", [for (p = _parts) p[0]],
+                 ". Nothing generated."));
+    else
+        nicepad_mesh(_sel[0][1]);
+}
+
+// ---------------------------------------------------------------------
+//  Lookup and layout
+// ---------------------------------------------------------------------
+
+// List of [part_name, mesh_id] for a variant key ("" -> []).
+function nicepad_parts(v) =
+    let (hit = [for (e = nicepad_variants()) if (e[0] == v) e[1]])
+    len(hit) == 0 ? [] : hit[0];
+
+// Shelf packing: returns [[x, y], ...] for each [w, d] size.
+function _shelf(sz, sp, W, i = 0, x = 0, y = 0, rowh = 0, acc = []) =
+    i >= len(sz) ? acc :
+    let (w = sz[i][0], d = sz[i][1],
+         wrap = x > 0 && x + w > W,
+         nx = wrap ? 0 : x,
+         ny = wrap ? y + rowh + sp : y,
+         nrh = wrap ? d : max(rowh, d))
+    _shelf(sz, sp, W, i + 1, nx + w + sp, ny, nrh, concat(acc, [[nx, ny]]));
+
+module nicepad_layout(parts, sp, W) {
+    sizes = [for (p = parts) nicepad_mesh_size()[p[1]]];
+    pos = _shelf(sizes, sp, W);
+    ext = [max([for (i = [0:len(parts)-1]) pos[i][0] + sizes[i][0]]),
+           max([for (i = [0:len(parts)-1]) pos[i][1] + sizes[i][1]])];
+    if (ext[0] > W || ext[1] > W)
+        echo(str("NICE!PAD v2 WARNING: parts need ", ext[0], " x ", ext[1],
+                 " mm, larger than the ", W, " mm plate. ",
+                 "Generate the parts one at a time instead."));
+    // centre the whole layout on the origin
+    translate([-ext[0] / 2, -ext[1] / 2, 0])
+        for (i = [0:len(parts)-1])
+            translate([pos[i][0], pos[i][1], 0])
+                nicepad_mesh(parts[i][1]);
+}
+
+// ---------------------------------------------------------------------
+//  Generated data: variants, mesh sizes and meshes
+//  Each mesh is stored with its bounding-box minimum at the origin,
+//  as integer coordinates in units of nicepad_q() mm.
+//  (Data are functions because top-level variables are evaluated in order.)
+// ---------------------------------------------------------------------
+
+{{DATA}}

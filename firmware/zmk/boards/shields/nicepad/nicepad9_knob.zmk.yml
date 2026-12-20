@@ -1,0 +1,9 @@
+file_format: "1"
+id: nicepad9_knob
+name: Nicepad 9-key Knob
+type: shield
+requires: [pro_micro]
+features:
+  - keys
+  - display
+  - encoder

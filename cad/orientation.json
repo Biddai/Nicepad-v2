@@ -1,0 +1,63 @@
+{
+  "_comment": [
+    "Print orientation of each NICE!PAD v2 part type, applied to the STLs Fusion exports in the component frame (bottom underside = -Z, deck tilted 3.4258 deg about Y).",
+    "Each part's 'steps' are applied in order to the exported mesh, as rotations about the fixed X/Y/Z axes. The part is then moved onto the bed (z min = 0) and centred in XY. The 'matrix' is the composed 3x3 result, for reference only: tools read 'steps'.",
+    "Derived from the v1 Bambu Studio projects (Nicepad/3D Print Files/Nicepad 6-key.3mf and Nicepad 9-key.3mf) by composing each build-item transform with its component transform and mesh, then finding the face that touches z=0. v1 top, plate and bottom were matched to the v2 parts of 6k/9k-noknob-096-wired by volume, bounding box and sample-distance shape score.",
+    "v1 exported top and plate in the deck frame (deck flat) and printed both upside down: the keycap-side deck face (+Z in that frame) on the bed. In v2 that face has normal (sin t, 0, cos t) with t = deck_tilt_deg, so the part is first tilted by -t about Y (deck flat), then flipped 180 deg about X.",
+    "v1 exported the bottom with a flat inner floor and a tilted underside, and Bambu rotated it by the tilt about Y so the underside lay on the bed. In v2 the underside is already the flat -Z face, so the bottom needs no rotation.",
+    "The OLED retainer has no v1 counterpart (UNCONFIRMED): it is tilted flat by -t about Y so its underside (the face that sits on the top case, also its largest flat face) is on the bed.",
+    "Yaw on the bed is arbitrary in v1 (0 or 180 deg, plus a 1 deg drift on one part); the long axis is kept along X as modelled.",
+    "deck_tilt_deg was measured from the area-weighted normals of the tilted faces of all 16 variants (3.4257 to 3.4262 deg); v1 9-key bottom used 3.426 deg. orient_stls.py re-measures it and warns if a re-export disagrees."
+  ],
+  "deck_tilt_deg": 3.4258,
+  "parts": {
+    "top": {
+      "steps": [
+        [
+          "y",
+          "-deck_tilt"
+        ],
+        [
+          "x",
+          180
+        ]
+      ],
+      "bed_face": "keycap-side deck face (upside down)",
+      "v1": "6-key 'Top Case 1 (1)', 9-key 'Top Case Thread'",
+      "confirmed": true
+    },
+    "plate": {
+      "steps": [
+        [
+          "y",
+          "-deck_tilt"
+        ],
+        [
+          "x",
+          180
+        ]
+      ],
+      "bed_face": "top (keycap-side) face of the plate (upside down)",
+      "v1": "6-key 'Plate (1)', 9-key 'Body2'",
+      "confirmed": true
+    },
+    "bottom": {
+      "steps": [],
+      "bed_face": "flat underside",
+      "v1": "6-key 'Bottom Case Body Mirror', 9-key 'Body1'",
+      "confirmed": true
+    },
+    "oled_retainer": {
+      "steps": [
+        [
+          "y",
+          "-deck_tilt"
+        ]
+      ],
+      "bed_face": "underside (rests on the top case), largest flat face",
+      "v1": null,
+      "confirmed": true,
+      "confirmed_by": "user, 2026-12-20"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+# NICE!PAD v2 wireless firmware - GitHub Actions build matrix.
+#
+# Shields (boards/shields/nicepad):
+#   nicepad6_noknob 6 keys + layer key
+#   nicepad6_knob   6 keys + knob (push = layer key)
+#   nicepad9_noknob 9 keys + layer key
+#   nicepad9_knob   9 keys + knob (push = layer key)
+# Add-on shield (boards/shields/nicepad_oled_091):
+#   nicepad_oled_091  0.91" 128x32 OLED instead of the default 0.96" 128x64.
+#                     Must come after the main shield.
+#
+# Every build has ZMK Studio enabled (unlocked) over USB.
+---
+include:
+  - board: nice_nano_v2
+    shield: nicepad6_noknob
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
+    artifact-name: 6k-noknob-096-wireless
+  - board: nice_nano_v2
+    shield: nicepad6_noknob nicepad_oled_091
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
+    artifact-name: 6k-noknob-091-wireless
+  - board: nice_nano_v2
+    shield: nicepad6_knob
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
+    artifact-name: 6k-knob-096-wireless
+  - board: nice_nano_v2
+    shield: nicepad6_knob nicepad_oled_091
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
+    artifact-name: 6k-knob-091-wireless
+  - board: nice_nano_v2
+    shield: nicepad9_noknob
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
+    artifact-name: 9k-noknob-096-wireless
+  - board: nice_nano_v2
+    shield: nicepad9_noknob nicepad_oled_091
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
+    artifact-name: 9k-noknob-091-wireless
+  - board: nice_nano_v2
+    shield: nicepad9_knob
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
+    artifact-name: 9k-knob-096-wireless
+  - board: nice_nano_v2
+    shield: nicepad9_knob nicepad_oled_091
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
+    artifact-name: 9k-knob-091-wireless
+  - board: nice_nano_v2
+    shield: settings_reset
+    artifact-name: settings-reset

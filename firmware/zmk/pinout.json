@@ -1,0 +1,723 @@
+{
+  "_comment": "NICE!PAD v2 wireless (ZMK) pin map for a nice!nano v2 or nice!nano v2 clone (nRF52840 'SuperMini'). Every switch is wired between its pin and GND (internal pull-ups, active low). OLED and encoder run from VCC (3.3V) and GND.",
+  "controller": "nice!nano v2 (or clone)",
+  "power": {
+    "battery_plus": "B+ (via the on/off switch)",
+    "battery_minus": "B- / GND",
+    "on_off_switch": "inline on the battery + lead, between battery + and B+",
+    "oled_vcc": "VCC (3.3V)",
+    "encoder_vcc": "VCC (3.3V)",
+    "battery_options": [
+      "401730 LiPo 3.7V ~170mAh with protection circuit (recommended, ~4x17x30mm, total length incl. PCB <= 32mm)",
+      "602030 LiPo 3.7V ~300mAh with protection circuit (larger, ~6x20x30mm, tight fit - test-fit before closing the case)"
+    ]
+  },
+  "avoid_pins": {
+    "P0.13": "nice!nano v2 VCC (external power) control, not on a header pin",
+    "P0.04": "battery voltage sense (internal divider, AIN2)",
+    "P0.15": "blue status LED",
+    "P0.18": "RESET"
+  },
+  "variants": {
+    "6k-noknob-096-wireless": {
+      "artifact": "6k-noknob-096-wireless",
+      "uf2": "ready-firmware/wireless/6k-noknob-096-wireless.uf2",
+      "board": "nice_nano_v2",
+      "shields": [
+        "nicepad6_noknob"
+      ],
+      "key_count": 7,
+      "oled": {
+        "size": "0.96\" 128x64",
+        "driver": "SSD1306",
+        "i2c_address": "0x3C",
+        "sda": {
+          "function": "OLED SDA",
+          "pro_micro": "D2",
+          "nrf": "P0.17"
+        },
+        "scl": {
+          "function": "OLED SCL",
+          "pro_micro": "D3",
+          "nrf": "P0.20"
+        }
+      },
+      "keys": [
+        {
+          "index": 0,
+          "function": "Layer key (top)",
+          "pro_micro": "D4",
+          "nrf": "P0.22"
+        },
+        {
+          "index": 1,
+          "function": "Row 1 left",
+          "pro_micro": "D5",
+          "nrf": "P0.24"
+        },
+        {
+          "index": 2,
+          "function": "Row 1 middle",
+          "pro_micro": "D6",
+          "nrf": "P1.00"
+        },
+        {
+          "index": 3,
+          "function": "Row 1 right",
+          "pro_micro": "D15",
+          "nrf": "P1.13"
+        },
+        {
+          "index": 4,
+          "function": "Row 2 left",
+          "pro_micro": "D7",
+          "nrf": "P0.11"
+        },
+        {
+          "index": 5,
+          "function": "Row 2 middle",
+          "pro_micro": "D14",
+          "nrf": "P1.11"
+        },
+        {
+          "index": 6,
+          "function": "Row 2 right",
+          "pro_micro": "D16",
+          "nrf": "P0.10"
+        }
+      ],
+      "encoder": null
+    },
+    "6k-noknob-091-wireless": {
+      "artifact": "6k-noknob-091-wireless",
+      "uf2": "ready-firmware/wireless/6k-noknob-091-wireless.uf2",
+      "board": "nice_nano_v2",
+      "shields": [
+        "nicepad6_noknob",
+        "nicepad_oled_091"
+      ],
+      "key_count": 7,
+      "oled": {
+        "size": "0.91\" 128x32",
+        "driver": "SSD1306",
+        "i2c_address": "0x3C",
+        "sda": {
+          "function": "OLED SDA",
+          "pro_micro": "D2",
+          "nrf": "P0.17"
+        },
+        "scl": {
+          "function": "OLED SCL",
+          "pro_micro": "D3",
+          "nrf": "P0.20"
+        }
+      },
+      "keys": [
+        {
+          "index": 0,
+          "function": "Layer key (top)",
+          "pro_micro": "D4",
+          "nrf": "P0.22"
+        },
+        {
+          "index": 1,
+          "function": "Row 1 left",
+          "pro_micro": "D5",
+          "nrf": "P0.24"
+        },
+        {
+          "index": 2,
+          "function": "Row 1 middle",
+          "pro_micro": "D6",
+          "nrf": "P1.00"
+        },
+        {
+          "index": 3,
+          "function": "Row 1 right",
+          "pro_micro": "D15",
+          "nrf": "P1.13"
+        },
+        {
+          "index": 4,
+          "function": "Row 2 left",
+          "pro_micro": "D7",
+          "nrf": "P0.11"
+        },
+        {
+          "index": 5,
+          "function": "Row 2 middle",
+          "pro_micro": "D14",
+          "nrf": "P1.11"
+        },
+        {
+          "index": 6,
+          "function": "Row 2 right",
+          "pro_micro": "D16",
+          "nrf": "P0.10"
+        }
+      ],
+      "encoder": null
+    },
+    "6k-knob-096-wireless": {
+      "artifact": "6k-knob-096-wireless",
+      "uf2": "ready-firmware/wireless/6k-knob-096-wireless.uf2",
+      "board": "nice_nano_v2",
+      "shields": [
+        "nicepad6_knob"
+      ],
+      "key_count": 7,
+      "oled": {
+        "size": "0.96\" 128x64",
+        "driver": "SSD1306",
+        "i2c_address": "0x3C",
+        "sda": {
+          "function": "OLED SDA",
+          "pro_micro": "D2",
+          "nrf": "P0.17"
+        },
+        "scl": {
+          "function": "OLED SCL",
+          "pro_micro": "D3",
+          "nrf": "P0.20"
+        }
+      },
+      "keys": [
+        {
+          "index": 0,
+          "function": "Knob push switch (layer key)",
+          "pro_micro": "D4",
+          "nrf": "P0.22"
+        },
+        {
+          "index": 1,
+          "function": "Row 1 left",
+          "pro_micro": "D5",
+          "nrf": "P0.24"
+        },
+        {
+          "index": 2,
+          "function": "Row 1 middle",
+          "pro_micro": "D6",
+          "nrf": "P1.00"
+        },
+        {
+          "index": 3,
+          "function": "Row 1 right",
+          "pro_micro": "D15",
+          "nrf": "P1.13"
+        },
+        {
+          "index": 4,
+          "function": "Row 2 left",
+          "pro_micro": "D7",
+          "nrf": "P0.11"
+        },
+        {
+          "index": 5,
+          "function": "Row 2 middle",
+          "pro_micro": "D14",
+          "nrf": "P1.11"
+        },
+        {
+          "index": 6,
+          "function": "Row 2 right",
+          "pro_micro": "D16",
+          "nrf": "P0.10"
+        }
+      ],
+      "encoder": {
+        "type": "KY-040 (20 detents)",
+        "a_clk": {
+          "function": "Encoder A / CLK",
+          "pro_micro": "D21",
+          "nrf": "P0.31"
+        },
+        "b_dt": {
+          "function": "Encoder B / DT",
+          "pro_micro": "D20",
+          "nrf": "P0.29"
+        },
+        "push_switch": {
+          "function": "Encoder SW = layer key",
+          "pro_micro": "D4",
+          "nrf": "P0.22"
+        },
+        "note": "Swap A and B if the knob turns the wrong way."
+      }
+    },
+    "6k-knob-091-wireless": {
+      "artifact": "6k-knob-091-wireless",
+      "uf2": "ready-firmware/wireless/6k-knob-091-wireless.uf2",
+      "board": "nice_nano_v2",
+      "shields": [
+        "nicepad6_knob",
+        "nicepad_oled_091"
+      ],
+      "key_count": 7,
+      "oled": {
+        "size": "0.91\" 128x32",
+        "driver": "SSD1306",
+        "i2c_address": "0x3C",
+        "sda": {
+          "function": "OLED SDA",
+          "pro_micro": "D2",
+          "nrf": "P0.17"
+        },
+        "scl": {
+          "function": "OLED SCL",
+          "pro_micro": "D3",
+          "nrf": "P0.20"
+        }
+      },
+      "keys": [
+        {
+          "index": 0,
+          "function": "Knob push switch (layer key)",
+          "pro_micro": "D4",
+          "nrf": "P0.22"
+        },
+        {
+          "index": 1,
+          "function": "Row 1 left",
+          "pro_micro": "D5",
+          "nrf": "P0.24"
+        },
+        {
+          "index": 2,
+          "function": "Row 1 middle",
+          "pro_micro": "D6",
+          "nrf": "P1.00"
+        },
+        {
+          "index": 3,
+          "function": "Row 1 right",
+          "pro_micro": "D15",
+          "nrf": "P1.13"
+        },
+        {
+          "index": 4,
+          "function": "Row 2 left",
+          "pro_micro": "D7",
+          "nrf": "P0.11"
+        },
+        {
+          "index": 5,
+          "function": "Row 2 middle",
+          "pro_micro": "D14",
+          "nrf": "P1.11"
+        },
+        {
+          "index": 6,
+          "function": "Row 2 right",
+          "pro_micro": "D16",
+          "nrf": "P0.10"
+        }
+      ],
+      "encoder": {
+        "type": "KY-040 (20 detents)",
+        "a_clk": {
+          "function": "Encoder A / CLK",
+          "pro_micro": "D21",
+          "nrf": "P0.31"
+        },
+        "b_dt": {
+          "function": "Encoder B / DT",
+          "pro_micro": "D20",
+          "nrf": "P0.29"
+        },
+        "push_switch": {
+          "function": "Encoder SW = layer key",
+          "pro_micro": "D4",
+          "nrf": "P0.22"
+        },
+        "note": "Swap A and B if the knob turns the wrong way."
+      }
+    },
+    "9k-noknob-096-wireless": {
+      "artifact": "9k-noknob-096-wireless",
+      "uf2": "ready-firmware/wireless/9k-noknob-096-wireless.uf2",
+      "board": "nice_nano_v2",
+      "shields": [
+        "nicepad9_noknob"
+      ],
+      "key_count": 10,
+      "oled": {
+        "size": "0.96\" 128x64",
+        "driver": "SSD1306",
+        "i2c_address": "0x3C",
+        "sda": {
+          "function": "OLED SDA",
+          "pro_micro": "D2",
+          "nrf": "P0.17"
+        },
+        "scl": {
+          "function": "OLED SCL",
+          "pro_micro": "D3",
+          "nrf": "P0.20"
+        }
+      },
+      "keys": [
+        {
+          "index": 0,
+          "function": "Layer key (top)",
+          "pro_micro": "D4",
+          "nrf": "P0.22"
+        },
+        {
+          "index": 1,
+          "function": "Row 1 left",
+          "pro_micro": "D5",
+          "nrf": "P0.24"
+        },
+        {
+          "index": 2,
+          "function": "Row 1 middle",
+          "pro_micro": "D6",
+          "nrf": "P1.00"
+        },
+        {
+          "index": 3,
+          "function": "Row 1 right",
+          "pro_micro": "D15",
+          "nrf": "P1.13"
+        },
+        {
+          "index": 4,
+          "function": "Row 2 left",
+          "pro_micro": "D7",
+          "nrf": "P0.11"
+        },
+        {
+          "index": 5,
+          "function": "Row 2 middle",
+          "pro_micro": "D14",
+          "nrf": "P1.11"
+        },
+        {
+          "index": 6,
+          "function": "Row 2 right",
+          "pro_micro": "D16",
+          "nrf": "P0.10"
+        },
+        {
+          "index": 7,
+          "function": "Row 3 left",
+          "pro_micro": "D8",
+          "nrf": "P1.04"
+        },
+        {
+          "index": 8,
+          "function": "Row 3 middle",
+          "pro_micro": "D19",
+          "nrf": "P0.02"
+        },
+        {
+          "index": 9,
+          "function": "Row 3 right",
+          "pro_micro": "D10",
+          "nrf": "P0.09"
+        }
+      ],
+      "encoder": null
+    },
+    "9k-noknob-091-wireless": {
+      "artifact": "9k-noknob-091-wireless",
+      "uf2": "ready-firmware/wireless/9k-noknob-091-wireless.uf2",
+      "board": "nice_nano_v2",
+      "shields": [
+        "nicepad9_noknob",
+        "nicepad_oled_091"
+      ],
+      "key_count": 10,
+      "oled": {
+        "size": "0.91\" 128x32",
+        "driver": "SSD1306",
+        "i2c_address": "0x3C",
+        "sda": {
+          "function": "OLED SDA",
+          "pro_micro": "D2",
+          "nrf": "P0.17"
+        },
+        "scl": {
+          "function": "OLED SCL",
+          "pro_micro": "D3",
+          "nrf": "P0.20"
+        }
+      },
+      "keys": [
+        {
+          "index": 0,
+          "function": "Layer key (top)",
+          "pro_micro": "D4",
+          "nrf": "P0.22"
+        },
+        {
+          "index": 1,
+          "function": "Row 1 left",
+          "pro_micro": "D5",
+          "nrf": "P0.24"
+        },
+        {
+          "index": 2,
+          "function": "Row 1 middle",
+          "pro_micro": "D6",
+          "nrf": "P1.00"
+        },
+        {
+          "index": 3,
+          "function": "Row 1 right",
+          "pro_micro": "D15",
+          "nrf": "P1.13"
+        },
+        {
+          "index": 4,
+          "function": "Row 2 left",
+          "pro_micro": "D7",
+          "nrf": "P0.11"
+        },
+        {
+          "index": 5,
+          "function": "Row 2 middle",
+          "pro_micro": "D14",
+          "nrf": "P1.11"
+        },
+        {
+          "index": 6,
+          "function": "Row 2 right",
+          "pro_micro": "D16",
+          "nrf": "P0.10"
+        },
+        {
+          "index": 7,
+          "function": "Row 3 left",
+          "pro_micro": "D8",
+          "nrf": "P1.04"
+        },
+        {
+          "index": 8,
+          "function": "Row 3 middle",
+          "pro_micro": "D19",
+          "nrf": "P0.02"
+        },
+        {
+          "index": 9,
+          "function": "Row 3 right",
+          "pro_micro": "D10",
+          "nrf": "P0.09"
+        }
+      ],
+      "encoder": null
+    },
+    "9k-knob-096-wireless": {
+      "artifact": "9k-knob-096-wireless",
+      "uf2": "ready-firmware/wireless/9k-knob-096-wireless.uf2",
+      "board": "nice_nano_v2",
+      "shields": [
+        "nicepad9_knob"
+      ],
+      "key_count": 10,
+      "oled": {
+        "size": "0.96\" 128x64",
+        "driver": "SSD1306",
+        "i2c_address": "0x3C",
+        "sda": {
+          "function": "OLED SDA",
+          "pro_micro": "D2",
+          "nrf": "P0.17"
+        },
+        "scl": {
+          "function": "OLED SCL",
+          "pro_micro": "D3",
+          "nrf": "P0.20"
+        }
+      },
+      "keys": [
+        {
+          "index": 0,
+          "function": "Knob push switch (layer key)",
+          "pro_micro": "D4",
+          "nrf": "P0.22"
+        },
+        {
+          "index": 1,
+          "function": "Row 1 left",
+          "pro_micro": "D5",
+          "nrf": "P0.24"
+        },
+        {
+          "index": 2,
+          "function": "Row 1 middle",
+          "pro_micro": "D6",
+          "nrf": "P1.00"
+        },
+        {
+          "index": 3,
+          "function": "Row 1 right",
+          "pro_micro": "D15",
+          "nrf": "P1.13"
+        },
+        {
+          "index": 4,
+          "function": "Row 2 left",
+          "pro_micro": "D7",
+          "nrf": "P0.11"
+        },
+        {
+          "index": 5,
+          "function": "Row 2 middle",
+          "pro_micro": "D14",
+          "nrf": "P1.11"
+        },
+        {
+          "index": 6,
+          "function": "Row 2 right",
+          "pro_micro": "D16",
+          "nrf": "P0.10"
+        },
+        {
+          "index": 7,
+          "function": "Row 3 left",
+          "pro_micro": "D8",
+          "nrf": "P1.04"
+        },
+        {
+          "index": 8,
+          "function": "Row 3 middle",
+          "pro_micro": "D19",
+          "nrf": "P0.02"
+        },
+        {
+          "index": 9,
+          "function": "Row 3 right",
+          "pro_micro": "D10",
+          "nrf": "P0.09"
+        }
+      ],
+      "encoder": {
+        "type": "KY-040 (20 detents)",
+        "a_clk": {
+          "function": "Encoder A / CLK",
+          "pro_micro": "D21",
+          "nrf": "P0.31"
+        },
+        "b_dt": {
+          "function": "Encoder B / DT",
+          "pro_micro": "D20",
+          "nrf": "P0.29"
+        },
+        "push_switch": {
+          "function": "Encoder SW = layer key",
+          "pro_micro": "D4",
+          "nrf": "P0.22"
+        },
+        "note": "Swap A and B if the knob turns the wrong way."
+      }
+    },
+    "9k-knob-091-wireless": {
+      "artifact": "9k-knob-091-wireless",
+      "uf2": "ready-firmware/wireless/9k-knob-091-wireless.uf2",
+      "board": "nice_nano_v2",
+      "shields": [
+        "nicepad9_knob",
+        "nicepad_oled_091"
+      ],
+      "key_count": 10,
+      "oled": {
+        "size": "0.91\" 128x32",
+        "driver": "SSD1306",
+        "i2c_address": "0x3C",
+        "sda": {
+          "function": "OLED SDA",
+          "pro_micro": "D2",
+          "nrf": "P0.17"
+        },
+        "scl": {
+          "function": "OLED SCL",
+          "pro_micro": "D3",
+          "nrf": "P0.20"
+        }
+      },
+      "keys": [
+        {
+          "index": 0,
+          "function": "Knob push switch (layer key)",
+          "pro_micro": "D4",
+          "nrf": "P0.22"
+        },
+        {
+          "index": 1,
+          "function": "Row 1 left",
+          "pro_micro": "D5",
+          "nrf": "P0.24"
+        },
+        {
+          "index": 2,
+          "function": "Row 1 middle",
+          "pro_micro": "D6",
+          "nrf": "P1.00"
+        },
+        {
+          "index": 3,
+          "function": "Row 1 right",
+          "pro_micro": "D15",
+          "nrf": "P1.13"
+        },
+        {
+          "index": 4,
+          "function": "Row 2 left",
+          "pro_micro": "D7",
+          "nrf": "P0.11"
+        },
+        {
+          "index": 5,
+          "function": "Row 2 middle",
+          "pro_micro": "D14",
+          "nrf": "P1.11"
+        },
+        {
+          "index": 6,
+          "function": "Row 2 right",
+          "pro_micro": "D16",
+          "nrf": "P0.10"
+        },
+        {
+          "index": 7,
+          "function": "Row 3 left",
+          "pro_micro": "D8",
+          "nrf": "P1.04"
+        },
+        {
+          "index": 8,
+          "function": "Row 3 middle",
+          "pro_micro": "D19",
+          "nrf": "P0.02"
+        },
+        {
+          "index": 9,
+          "function": "Row 3 right",
+          "pro_micro": "D10",
+          "nrf": "P0.09"
+        }
+      ],
+      "encoder": {
+        "type": "KY-040 (20 detents)",
+        "a_clk": {
+          "function": "Encoder A / CLK",
+          "pro_micro": "D21",
+          "nrf": "P0.31"
+        },
+        "b_dt": {
+          "function": "Encoder B / DT",
+          "pro_micro": "D20",
+          "nrf": "P0.29"
+        },
+        "push_switch": {
+          "function": "Encoder SW = layer key",
+          "pro_micro": "D4",
+          "nrf": "P0.22"
+        },
+        "note": "Swap A and B if the knob turns the wrong way."
+      }
+    }
+  }
+}

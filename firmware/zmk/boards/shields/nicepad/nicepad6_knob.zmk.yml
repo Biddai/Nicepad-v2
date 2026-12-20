@@ -1,0 +1,9 @@
+file_format: "1"
+id: nicepad6_knob
+name: Nicepad 6-key Knob
+type: shield
+requires: [pro_micro]
+features:
+  - keys
+  - display
+  - encoder

@@ -1,0 +1,8 @@
+file_format: "1"
+id: nicepad9_noknob
+name: Nicepad 9-key
+type: shield
+requires: [pro_micro]
+features:
+  - keys
+  - display

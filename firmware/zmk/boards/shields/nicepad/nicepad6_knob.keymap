@@ -1,0 +1,3 @@
+/* NICE!PAD 6-key with knob: same layers (nicepad6_keymap.dtsi), plus volume on the knob. */
+#define NICEPAD_KNOB
+#include "nicepad6_keymap.dtsi"

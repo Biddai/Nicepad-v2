@@ -1,0 +1,2538 @@
+{
+ "quant": 0.001,
+ "decimate": 0.0,
+ "orientation": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\orientation.json",
+ "entries": [
+  {
+   "variant": "6k-knob-091-wired",
+   "part": "bottom",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-091-wired\\bottom.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-091-wired\\print\\bottom.stl",
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh": 0,
+   "offset_mm": [
+    -48.514469146728516,
+    -36.57473373413086,
+    -0.30000001192092896
+   ],
+   "dropped_faces": 14,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-knob-091-wired",
+   "part": "oled_retainer",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-091-wired\\oled_retainer.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-091-wired\\print\\oled_retainer.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.059755869899,
+     0.0,
+     0.99821302136
+    ]
+   ],
+   "mesh": 1,
+   "offset_mm": [
+    -47.95091886658035,
+    -5.049782752990723,
+    9.742475823391066
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-knob-091-wired",
+   "part": "plate",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-091-wired\\plate.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-091-wired\\print\\plate.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 2,
+   "offset_mm": [
+    -20.411919611897783,
+    -36.050140380859375,
+    -13.6426150468198
+   ],
+   "dropped_faces": 56,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-knob-091-wired",
+   "part": "top",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-091-wired\\top.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-091-wired\\print\\top.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 3,
+   "offset_mm": [
+    -50.8369270046999,
+    -38.57526779174805,
+    -21.442619956324464
+   ],
+   "dropped_faces": 78,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-knob-091-wireless",
+   "part": "bottom",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-091-wireless\\bottom.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-091-wireless\\print\\bottom.stl",
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh": 4,
+   "offset_mm": [
+    -48.514469146728516,
+    -36.57473373413086,
+    -0.30000001192092896
+   ],
+   "dropped_faces": 14,
+   "cleaned_faces": 260
+  },
+  {
+   "variant": "6k-knob-091-wireless",
+   "part": "oled_retainer",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-091-wireless\\oled_retainer.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-091-wireless\\print\\oled_retainer.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.059755869899,
+     0.0,
+     0.99821302136
+    ]
+   ],
+   "mesh": 1,
+   "offset_mm": [
+    -48.01067467949126,
+    -5.049782752990723,
+    10.74068884475107
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-knob-091-wireless",
+   "part": "plate",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-091-wireless\\plate.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-091-wireless\\print\\plate.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 2,
+   "offset_mm": [
+    -20.471675481796332,
+    -36.050140380859375,
+    -14.640828068179804
+   ],
+   "dropped_faces": 56,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-knob-091-wireless",
+   "part": "top",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-091-wireless\\top.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-091-wireless\\print\\top.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 5,
+   "offset_mm": [
+    -50.89668287459845,
+    -38.57526779174805,
+    -22.44083297768447
+   ],
+   "dropped_faces": 78,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-knob-096-wired",
+   "part": "bottom",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-096-wired\\bottom.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-096-wired\\print\\bottom.stl",
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh": 0,
+   "offset_mm": [
+    -48.514469146728516,
+    -36.57473373413086,
+    -0.30000001192092896
+   ],
+   "dropped_faces": 14,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-knob-096-wired",
+   "part": "oled_retainer",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-096-wired\\oled_retainer.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-096-wired\\print\\oled_retainer.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.059755869899,
+     0.0,
+     0.99821302136
+    ]
+   ],
+   "mesh": 6,
+   "offset_mm": [
+    -45.35116304079352,
+    -2.999444007873535,
+    9.742478158567971
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-knob-096-wired",
+   "part": "plate",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-096-wired\\plate.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-096-wired\\print\\plate.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 2,
+   "offset_mm": [
+    -20.411919611897783,
+    -36.050140380859375,
+    -13.6426150468198
+   ],
+   "dropped_faces": 56,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-knob-096-wired",
+   "part": "top",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-096-wired\\top.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-096-wired\\print\\top.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 7,
+   "offset_mm": [
+    -50.8369270046999,
+    -38.57526779174805,
+    -21.442619956324464
+   ],
+   "dropped_faces": 78,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-knob-096-wireless",
+   "part": "bottom",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-096-wireless\\bottom.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-096-wireless\\print\\bottom.stl",
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh": 4,
+   "offset_mm": [
+    -48.514469146728516,
+    -36.57473373413086,
+    -0.30000001192092896
+   ],
+   "dropped_faces": 14,
+   "cleaned_faces": 260
+  },
+  {
+   "variant": "6k-knob-096-wireless",
+   "part": "oled_retainer",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-096-wireless\\oled_retainer.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-096-wireless\\print\\oled_retainer.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.059755869899,
+     0.0,
+     0.99821302136
+    ]
+   ],
+   "mesh": 6,
+   "offset_mm": [
+    -45.410918910692075,
+    -2.999444007873535,
+    10.740691179927975
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-knob-096-wireless",
+   "part": "plate",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-096-wireless\\plate.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-096-wireless\\print\\plate.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 2,
+   "offset_mm": [
+    -20.471675481796332,
+    -36.050140380859375,
+    -14.640828068179804
+   ],
+   "dropped_faces": 56,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-knob-096-wireless",
+   "part": "top",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-096-wireless\\top.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-knob-096-wireless\\print\\top.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 8,
+   "offset_mm": [
+    -50.89668287459845,
+    -38.57526779174805,
+    -22.44083297768447
+   ],
+   "dropped_faces": 78,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-noknob-091-wired",
+   "part": "bottom",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-091-wired\\bottom.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-091-wired\\print\\bottom.stl",
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh": 9,
+   "offset_mm": [
+    -48.514469146728516,
+    -36.57473373413086,
+    -0.30000001192092896
+   ],
+   "dropped_faces": 12,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-noknob-091-wired",
+   "part": "oled_retainer",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-091-wired\\oled_retainer.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-091-wired\\print\\oled_retainer.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.059755869899,
+     0.0,
+     0.99821302136
+    ]
+   ],
+   "mesh": 1,
+   "offset_mm": [
+    -47.95091886658035,
+    -5.049782752990723,
+    9.742475823391066
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-noknob-091-wired",
+   "part": "plate",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-091-wired\\plate.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-091-wired\\print\\plate.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 10,
+   "offset_mm": [
+    -45.81191998006844,
+    -36.050140380859375,
+    -13.642614539047456
+   ],
+   "dropped_faces": 60,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-noknob-091-wired",
+   "part": "top",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-091-wired\\top.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-091-wired\\print\\top.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 11,
+   "offset_mm": [
+    -50.8369270046999,
+    -38.57526779174805,
+    -21.442619956324464
+   ],
+   "dropped_faces": 78,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-noknob-091-wireless",
+   "part": "bottom",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-091-wireless\\bottom.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-091-wireless\\print\\bottom.stl",
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh": 12,
+   "offset_mm": [
+    -48.514469146728516,
+    -36.57473373413086,
+    -0.30000001192092896
+   ],
+   "dropped_faces": 12,
+   "cleaned_faces": 260
+  },
+  {
+   "variant": "6k-noknob-091-wireless",
+   "part": "oled_retainer",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-091-wireless\\oled_retainer.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-091-wireless\\print\\oled_retainer.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.059755869899,
+     0.0,
+     0.99821302136
+    ]
+   ],
+   "mesh": 1,
+   "offset_mm": [
+    -48.01067467949126,
+    -5.049782752990723,
+    10.74068884475107
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-noknob-091-wireless",
+   "part": "plate",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-091-wireless\\plate.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-091-wireless\\print\\plate.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 13,
+   "offset_mm": [
+    -45.871675849966984,
+    -36.050140380859375,
+    -14.64082756040746
+   ],
+   "dropped_faces": 60,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-noknob-091-wireless",
+   "part": "top",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-091-wireless\\top.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-091-wireless\\print\\top.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 14,
+   "offset_mm": [
+    -50.89668287459845,
+    -38.57526779174805,
+    -22.44083297768447
+   ],
+   "dropped_faces": 78,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-noknob-096-wired",
+   "part": "bottom",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-096-wired\\bottom.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-096-wired\\print\\bottom.stl",
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh": 9,
+   "offset_mm": [
+    -48.514469146728516,
+    -36.57473373413086,
+    -0.30000001192092896
+   ],
+   "dropped_faces": 12,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-noknob-096-wired",
+   "part": "oled_retainer",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-096-wired\\oled_retainer.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-096-wired\\print\\oled_retainer.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.059755869899,
+     0.0,
+     0.99821302136
+    ]
+   ],
+   "mesh": 6,
+   "offset_mm": [
+    -45.35116304079352,
+    -2.999444007873535,
+    9.742478158567971
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-noknob-096-wired",
+   "part": "plate",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-096-wired\\plate.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-096-wired\\print\\plate.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 10,
+   "offset_mm": [
+    -45.81191998006844,
+    -36.050140380859375,
+    -13.642614539047456
+   ],
+   "dropped_faces": 60,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-noknob-096-wired",
+   "part": "top",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-096-wired\\top.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-096-wired\\print\\top.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 15,
+   "offset_mm": [
+    -50.8369270046999,
+    -38.57526779174805,
+    -21.442619956324464
+   ],
+   "dropped_faces": 78,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-noknob-096-wireless",
+   "part": "bottom",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-096-wireless\\bottom.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-096-wireless\\print\\bottom.stl",
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh": 12,
+   "offset_mm": [
+    -48.514469146728516,
+    -36.57473373413086,
+    -0.30000001192092896
+   ],
+   "dropped_faces": 12,
+   "cleaned_faces": 260
+  },
+  {
+   "variant": "6k-noknob-096-wireless",
+   "part": "oled_retainer",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-096-wireless\\oled_retainer.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-096-wireless\\print\\oled_retainer.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.059755869899,
+     0.0,
+     0.99821302136
+    ]
+   ],
+   "mesh": 6,
+   "offset_mm": [
+    -45.410918910692075,
+    -2.999444007873535,
+    10.740691179927975
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-noknob-096-wireless",
+   "part": "plate",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-096-wireless\\plate.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-096-wireless\\print\\plate.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 13,
+   "offset_mm": [
+    -45.871675849966984,
+    -36.050140380859375,
+    -14.64082756040746
+   ],
+   "dropped_faces": 60,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "6k-noknob-096-wireless",
+   "part": "top",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-096-wireless\\top.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\6k-noknob-096-wireless\\print\\top.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 16,
+   "offset_mm": [
+    -50.89668287459845,
+    -38.57526779174805,
+    -22.44083297768447
+   ],
+   "dropped_faces": 78,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-knob-091-wired",
+   "part": "bottom",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-091-wired\\bottom.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-091-wired\\print\\bottom.stl",
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh": 17,
+   "offset_mm": [
+    -48.514469146728516,
+    -36.57473373413086,
+    -0.30000001192092896
+   ],
+   "dropped_faces": 2,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-knob-091-wired",
+   "part": "oled_retainer",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-091-wired\\oled_retainer.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-091-wired\\print\\oled_retainer.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.059755869899,
+     0.0,
+     0.99821302136
+    ]
+   ],
+   "mesh": 1,
+   "offset_mm": [
+    -47.95091886658035,
+    -5.049782752990723,
+    9.742475823391066
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-knob-091-wired",
+   "part": "plate",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-091-wired\\plate.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-091-wired\\print\\plate.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 18,
+   "offset_mm": [
+    -20.411919611897783,
+    -36.050140380859375,
+    -13.642548366578024
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-knob-091-wired",
+   "part": "top",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-091-wired\\top.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-091-wired\\print\\top.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 19,
+   "offset_mm": [
+    -50.8369270046999,
+    -38.57526779174805,
+    -21.442552922897903
+   ],
+   "dropped_faces": 46,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-knob-091-wireless",
+   "part": "bottom",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-091-wireless\\bottom.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-091-wireless\\print\\bottom.stl",
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh": 20,
+   "offset_mm": [
+    -48.514469146728516,
+    -36.57473373413086,
+    -0.30000001192092896
+   ],
+   "dropped_faces": 2,
+   "cleaned_faces": 240
+  },
+  {
+   "variant": "9k-knob-091-wireless",
+   "part": "oled_retainer",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-091-wireless\\oled_retainer.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-091-wireless\\print\\oled_retainer.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.059755869899,
+     0.0,
+     0.99821302136
+    ]
+   ],
+   "mesh": 1,
+   "offset_mm": [
+    -48.01067467949126,
+    -5.049782752990723,
+    10.74068884475107
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-knob-091-wireless",
+   "part": "plate",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-091-wireless\\plate.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-091-wireless\\print\\plate.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 18,
+   "offset_mm": [
+    -20.471675481796332,
+    -36.050140380859375,
+    -14.640761387938028
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-knob-091-wireless",
+   "part": "top",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-091-wireless\\top.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-091-wireless\\print\\top.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 19,
+   "offset_mm": [
+    -50.89668287459845,
+    -38.57526779174805,
+    -22.440765944257908
+   ],
+   "dropped_faces": 46,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-knob-096-wired",
+   "part": "bottom",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-096-wired\\bottom.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-096-wired\\print\\bottom.stl",
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh": 17,
+   "offset_mm": [
+    -48.514469146728516,
+    -36.57473373413086,
+    -0.30000001192092896
+   ],
+   "dropped_faces": 2,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-knob-096-wired",
+   "part": "oled_retainer",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-096-wired\\oled_retainer.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-096-wired\\print\\oled_retainer.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.059755869899,
+     0.0,
+     0.99821302136
+    ]
+   ],
+   "mesh": 6,
+   "offset_mm": [
+    -45.35116304079352,
+    -2.999444007873535,
+    9.742478158567971
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-knob-096-wired",
+   "part": "plate",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-096-wired\\plate.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-096-wired\\print\\plate.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 18,
+   "offset_mm": [
+    -20.411919611897783,
+    -36.050140380859375,
+    -13.642548366578024
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-knob-096-wired",
+   "part": "top",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-096-wired\\top.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-096-wired\\print\\top.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 21,
+   "offset_mm": [
+    -50.8369270046999,
+    -38.57526779174805,
+    -21.442552922897903
+   ],
+   "dropped_faces": 46,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-knob-096-wireless",
+   "part": "bottom",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-096-wireless\\bottom.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-096-wireless\\print\\bottom.stl",
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh": 20,
+   "offset_mm": [
+    -48.514469146728516,
+    -36.57473373413086,
+    -0.30000001192092896
+   ],
+   "dropped_faces": 2,
+   "cleaned_faces": 240
+  },
+  {
+   "variant": "9k-knob-096-wireless",
+   "part": "oled_retainer",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-096-wireless\\oled_retainer.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-096-wireless\\print\\oled_retainer.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.059755869899,
+     0.0,
+     0.99821302136
+    ]
+   ],
+   "mesh": 6,
+   "offset_mm": [
+    -45.410918910692075,
+    -2.999444007873535,
+    10.740691179927975
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-knob-096-wireless",
+   "part": "plate",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-096-wireless\\plate.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-096-wireless\\print\\plate.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 18,
+   "offset_mm": [
+    -20.471675481796332,
+    -36.050140380859375,
+    -14.640761387938028
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-knob-096-wireless",
+   "part": "top",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-096-wireless\\top.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-knob-096-wireless\\print\\top.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 21,
+   "offset_mm": [
+    -50.89668287459845,
+    -38.57526779174805,
+    -22.440765944257908
+   ],
+   "dropped_faces": 46,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-noknob-091-wired",
+   "part": "bottom",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-091-wired\\bottom.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-091-wired\\print\\bottom.stl",
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh": 22,
+   "offset_mm": [
+    -48.514469146728516,
+    -36.57473373413086,
+    -0.30000001192092896
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-noknob-091-wired",
+   "part": "oled_retainer",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-091-wired\\oled_retainer.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-091-wired\\print\\oled_retainer.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.059755869899,
+     0.0,
+     0.99821302136
+    ]
+   ],
+   "mesh": 1,
+   "offset_mm": [
+    -47.95091886658035,
+    -5.049782752990723,
+    9.742475823391066
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-noknob-091-wired",
+   "part": "plate",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-091-wired\\plate.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-091-wired\\print\\plate.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 23,
+   "offset_mm": [
+    -45.81191998006844,
+    -36.050140380859375,
+    -13.642548366578024
+   ],
+   "dropped_faces": 4,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-noknob-091-wired",
+   "part": "top",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-091-wired\\top.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-091-wired\\print\\top.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 24,
+   "offset_mm": [
+    -50.8369270046999,
+    -38.57526779174805,
+    -21.442552922897903
+   ],
+   "dropped_faces": 46,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-noknob-091-wireless",
+   "part": "bottom",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-091-wireless\\bottom.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-091-wireless\\print\\bottom.stl",
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh": 25,
+   "offset_mm": [
+    -48.514469146728516,
+    -36.57473373413086,
+    -0.30000001192092896
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 240
+  },
+  {
+   "variant": "9k-noknob-091-wireless",
+   "part": "oled_retainer",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-091-wireless\\oled_retainer.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-091-wireless\\print\\oled_retainer.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.059755869899,
+     0.0,
+     0.99821302136
+    ]
+   ],
+   "mesh": 1,
+   "offset_mm": [
+    -48.01067467949126,
+    -5.049782752990723,
+    10.74068884475107
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-noknob-091-wireless",
+   "part": "plate",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-091-wireless\\plate.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-091-wireless\\print\\plate.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 26,
+   "offset_mm": [
+    -45.871675849966984,
+    -36.050140380859375,
+    -14.640761387938028
+   ],
+   "dropped_faces": 4,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-noknob-091-wireless",
+   "part": "top",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-091-wireless\\top.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-091-wireless\\print\\top.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 27,
+   "offset_mm": [
+    -50.89668287459845,
+    -38.57526779174805,
+    -22.440765944257908
+   ],
+   "dropped_faces": 46,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-noknob-096-wired",
+   "part": "bottom",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-096-wired\\bottom.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-096-wired\\print\\bottom.stl",
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh": 22,
+   "offset_mm": [
+    -48.514469146728516,
+    -36.57473373413086,
+    -0.30000001192092896
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-noknob-096-wired",
+   "part": "oled_retainer",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-096-wired\\oled_retainer.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-096-wired\\print\\oled_retainer.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.059755869899,
+     0.0,
+     0.99821302136
+    ]
+   ],
+   "mesh": 6,
+   "offset_mm": [
+    -45.35116304079352,
+    -2.999444007873535,
+    9.742478158567971
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-noknob-096-wired",
+   "part": "plate",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-096-wired\\plate.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-096-wired\\print\\plate.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 23,
+   "offset_mm": [
+    -45.81191998006844,
+    -36.050140380859375,
+    -13.642548366578024
+   ],
+   "dropped_faces": 4,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-noknob-096-wired",
+   "part": "top",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-096-wired\\top.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-096-wired\\print\\top.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 28,
+   "offset_mm": [
+    -50.8369270046999,
+    -38.57526779174805,
+    -21.442552922897903
+   ],
+   "dropped_faces": 46,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-noknob-096-wireless",
+   "part": "bottom",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-096-wireless\\bottom.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-096-wireless\\print\\bottom.stl",
+   "rotation": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh": 25,
+   "offset_mm": [
+    -48.514469146728516,
+    -36.57473373413086,
+    -0.30000001192092896
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 240
+  },
+  {
+   "variant": "9k-noknob-096-wireless",
+   "part": "oled_retainer",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-096-wireless\\oled_retainer.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-096-wireless\\print\\oled_retainer.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.059755869899,
+     0.0,
+     0.99821302136
+    ]
+   ],
+   "mesh": 6,
+   "offset_mm": [
+    -45.410918910692075,
+    -2.999444007873535,
+    10.740691179927975
+   ],
+   "dropped_faces": 0,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-noknob-096-wireless",
+   "part": "plate",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-096-wireless\\plate.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-096-wireless\\print\\plate.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 26,
+   "offset_mm": [
+    -45.871675849966984,
+    -36.050140380859375,
+    -14.640761387938028
+   ],
+   "dropped_faces": 4,
+   "cleaned_faces": 0
+  },
+  {
+   "variant": "9k-noknob-096-wireless",
+   "part": "top",
+   "stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-096-wireless\\top.stl",
+   "print_stl": "C:\\Users\\User\\Documents\\Nicepad Project\\v2\\Nicepad-v2\\cad\\9k-noknob-096-wireless\\print\\top.stl",
+   "rotation": [
+    [
+     0.99821302136,
+     0.0,
+     -0.059755869899
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    [
+     -0.059755869899,
+     0.0,
+     -0.99821302136
+    ]
+   ],
+   "mesh": 29,
+   "offset_mm": [
+    -50.89668287459845,
+    -38.57526779174805,
+    -22.440765944257908
+   ],
+   "dropped_faces": 46,
+   "cleaned_faces": 0
+  }
+ ],
+ "meshes": [
+  {
+   "id": 0,
+   "hash": "804dab958860b6f1e5ae48e771f94c7c02ca559c",
+   "faces": 3462,
+   "vertices": 1731,
+   "size_mm": [
+    70.32900000000001,
+    73.15,
+    12.937
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-knob-091-wired/bottom",
+    "6k-knob-096-wired/bottom"
+   ]
+  },
+  {
+   "id": 1,
+   "hash": "f00a87f27708a23f1780c25c00f43ec73e11a879",
+   "faces": 1832,
+   "vertices": 914,
+   "size_mm": [
+    22.5,
+    36.2,
+    7.3
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-knob-091-wired/oled_retainer",
+    "6k-knob-091-wireless/oled_retainer",
+    "6k-noknob-091-wired/oled_retainer",
+    "6k-noknob-091-wireless/oled_retainer",
+    "9k-knob-091-wired/oled_retainer",
+    "9k-knob-091-wireless/oled_retainer",
+    "9k-noknob-091-wired/oled_retainer",
+    "9k-noknob-091-wireless/oled_retainer"
+   ]
+  },
+  {
+   "id": 2,
+   "hash": "6cbe7943c6b2b8848e71cdfd501f6a4bf4a8e871",
+   "faces": 5780,
+   "vertices": 2868,
+   "size_mm": [
+    38.050000000000004,
+    72.10000000000001,
+    6.4
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-knob-091-wired/plate",
+    "6k-knob-091-wireless/plate",
+    "6k-knob-096-wired/plate",
+    "6k-knob-096-wireless/plate"
+   ]
+  },
+  {
+   "id": 3,
+   "hash": "4990b7f19f36b229655e6473794f1068a75f2fa4",
+   "faces": 3238,
+   "vertices": 1615,
+   "size_mm": [
+    74.5,
+    77.15,
+    13.674
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-knob-091-wired/top"
+   ]
+  },
+  {
+   "id": 4,
+   "hash": "60ce5f5b0fb92af4146d7f404d7b1e218f0c9340",
+   "faces": 8112,
+   "vertices": 4054,
+   "size_mm": [
+    70.389,
+    73.15,
+    13.936
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-knob-091-wireless/bottom",
+    "6k-knob-096-wireless/bottom"
+   ]
+  },
+  {
+   "id": 5,
+   "hash": "cb1a364bc6e84b0c8f3af6c5e89b4e8a6511b3ff",
+   "faces": 3238,
+   "vertices": 1615,
+   "size_mm": [
+    74.5,
+    77.15,
+    13.674
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-knob-091-wireless/top"
+   ]
+  },
+  {
+   "id": 6,
+   "hash": "73595c2df5af4ddc1300ee98ce90387e102a04fe",
+   "faces": 1924,
+   "vertices": 958,
+   "size_mm": [
+    23.6,
+    32.8,
+    4.0
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-knob-096-wired/oled_retainer",
+    "6k-knob-096-wireless/oled_retainer",
+    "6k-noknob-096-wired/oled_retainer",
+    "6k-noknob-096-wireless/oled_retainer",
+    "9k-knob-096-wired/oled_retainer",
+    "9k-knob-096-wireless/oled_retainer",
+    "9k-noknob-096-wired/oled_retainer",
+    "9k-noknob-096-wireless/oled_retainer"
+   ]
+  },
+  {
+   "id": 7,
+   "hash": "60eb0bf181441dd94eb507ca349e7b6a2b9d2ccd",
+   "faces": 9818,
+   "vertices": 4905,
+   "size_mm": [
+    74.5,
+    77.15,
+    13.674
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-knob-096-wired/top"
+   ]
+  },
+  {
+   "id": 8,
+   "hash": "5876b389c1b23a914668ec06e270a2585b36610a",
+   "faces": 9818,
+   "vertices": 4905,
+   "size_mm": [
+    74.5,
+    77.15,
+    13.674
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-knob-096-wireless/top"
+   ]
+  },
+  {
+   "id": 9,
+   "hash": "b9b2fb7673274c1c6ef85427514add8c8f789ddd",
+   "faces": 3144,
+   "vertices": 1572,
+   "size_mm": [
+    70.32900000000001,
+    73.15,
+    12.937
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-noknob-091-wired/bottom",
+    "6k-noknob-096-wired/bottom"
+   ]
+  },
+  {
+   "id": 10,
+   "hash": "de8f0a949bc70b5a1bbf8e78758422880bd6f497",
+   "faces": 8240,
+   "vertices": 4094,
+   "size_mm": [
+    63.45,
+    72.10000000000001,
+    6.4
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-noknob-091-wired/plate",
+    "6k-noknob-096-wired/plate"
+   ]
+  },
+  {
+   "id": 11,
+   "hash": "0c14f7db3f0106f2b154c4072ea93bd0730f19ae",
+   "faces": 2548,
+   "vertices": 1270,
+   "size_mm": [
+    74.5,
+    77.15,
+    13.674
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-noknob-091-wired/top"
+   ]
+  },
+  {
+   "id": 12,
+   "hash": "5ed698e2059e05da85fb841d06d7330197300cb6",
+   "faces": 7804,
+   "vertices": 3900,
+   "size_mm": [
+    70.389,
+    73.15,
+    13.936
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-noknob-091-wireless/bottom",
+    "6k-noknob-096-wireless/bottom"
+   ]
+  },
+  {
+   "id": 13,
+   "hash": "6f73c1f0f09313c3c60c2ba6a1f44f14a48bf8f3",
+   "faces": 8240,
+   "vertices": 4094,
+   "size_mm": [
+    63.45,
+    72.10000000000001,
+    6.4
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-noknob-091-wireless/plate",
+    "6k-noknob-096-wireless/plate"
+   ]
+  },
+  {
+   "id": 14,
+   "hash": "c697fcf95c8596934781e358aaf285d2d944819e",
+   "faces": 2548,
+   "vertices": 1270,
+   "size_mm": [
+    74.5,
+    77.15,
+    13.674
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-noknob-091-wireless/top"
+   ]
+  },
+  {
+   "id": 15,
+   "hash": "98d850aec30f991db61bead84a7e095963a64e59",
+   "faces": 9128,
+   "vertices": 4560,
+   "size_mm": [
+    74.5,
+    77.15,
+    13.674
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-noknob-096-wired/top"
+   ]
+  },
+  {
+   "id": 16,
+   "hash": "42b0edfd8ed9ba5163c6b938b72a8807a441409a",
+   "faces": 9128,
+   "vertices": 4560,
+   "size_mm": [
+    74.5,
+    77.15,
+    13.674
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "6k-noknob-096-wireless/top"
+   ]
+  },
+  {
+   "id": 17,
+   "hash": "7727b0975e4a8a6e93d56d9917e4f64d4129d7e3",
+   "faces": 4248,
+   "vertices": 2124,
+   "size_mm": [
+    89.345,
+    73.15,
+    12.937
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "9k-knob-091-wired/bottom",
+    "9k-knob-096-wired/bottom"
+   ]
+  },
+  {
+   "id": 18,
+   "hash": "5e8e3f804b634671011d344c11124303dc18877c",
+   "faces": 8928,
+   "vertices": 4432,
+   "size_mm": [
+    57.1,
+    72.10000000000001,
+    6.4
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "9k-knob-091-wired/plate",
+    "9k-knob-091-wireless/plate",
+    "9k-knob-096-wired/plate",
+    "9k-knob-096-wireless/plate"
+   ]
+  },
+  {
+   "id": 19,
+   "hash": "1376f841c0db97e9eca0601fdf54a354b2b30504",
+   "faces": 3084,
+   "vertices": 1538,
+   "size_mm": [
+    93.55,
+    77.15,
+    13.674
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "9k-knob-091-wired/top",
+    "9k-knob-091-wireless/top"
+   ]
+  },
+  {
+   "id": 20,
+   "hash": "0cd57882d6d97868a4c8a830e4426b5b1d3615b4",
+   "faces": 11304,
+   "vertices": 5650,
+   "size_mm": [
+    89.405,
+    73.15,
+    13.936
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "9k-knob-091-wireless/bottom",
+    "9k-knob-096-wireless/bottom"
+   ]
+  },
+  {
+   "id": 21,
+   "hash": "5a2d77d43e3e5d40e77938d521a49154232f95d2",
+   "faces": 9504,
+   "vertices": 4748,
+   "size_mm": [
+    93.55,
+    77.15,
+    13.674
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "9k-knob-096-wired/top",
+    "9k-knob-096-wireless/top"
+   ]
+  },
+  {
+   "id": 22,
+   "hash": "4aa5b01fa652cd6cc3bfe6498298b7646955fad9",
+   "faces": 3932,
+   "vertices": 1966,
+   "size_mm": [
+    89.345,
+    73.15,
+    12.937
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "9k-noknob-091-wired/bottom",
+    "9k-noknob-096-wired/bottom"
+   ]
+  },
+  {
+   "id": 23,
+   "hash": "74e9a3d02b8cf3616f1eaa4e18a0cfba0f359fe3",
+   "faces": 11122,
+   "vertices": 5525,
+   "size_mm": [
+    82.5,
+    72.10000000000001,
+    6.4
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "9k-noknob-091-wired/plate",
+    "9k-noknob-096-wired/plate"
+   ]
+  },
+  {
+   "id": 24,
+   "hash": "e5e4aa166e2ddaf8d79445e6a7eeb5ce0bbbb8c8",
+   "faces": 2428,
+   "vertices": 1210,
+   "size_mm": [
+    93.55,
+    77.15,
+    13.674
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "9k-noknob-091-wired/top"
+   ]
+  },
+  {
+   "id": 25,
+   "hash": "f4543ed9675f534bbe4867df20e2821bd9c345c6",
+   "faces": 10998,
+   "vertices": 5497,
+   "size_mm": [
+    89.405,
+    73.15,
+    13.936
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "9k-noknob-091-wireless/bottom",
+    "9k-noknob-096-wireless/bottom"
+   ]
+  },
+  {
+   "id": 26,
+   "hash": "369c379c03b5ad56ce45d96861922d6a9393e51e",
+   "faces": 11122,
+   "vertices": 5525,
+   "size_mm": [
+    82.5,
+    72.10000000000001,
+    6.4
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "9k-noknob-091-wireless/plate",
+    "9k-noknob-096-wireless/plate"
+   ]
+  },
+  {
+   "id": 27,
+   "hash": "ce18889cf5f12f2ae0320083d12bb355a093cdad",
+   "faces": 2428,
+   "vertices": 1210,
+   "size_mm": [
+    93.55,
+    77.15,
+    13.674
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "9k-noknob-091-wireless/top"
+   ]
+  },
+  {
+   "id": 28,
+   "hash": "5f59d4444534021e7ae07ea36d40b253f04d168a",
+   "faces": 8848,
+   "vertices": 4420,
+   "size_mm": [
+    93.55,
+    77.15,
+    13.674
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "9k-noknob-096-wired/top"
+   ]
+  },
+  {
+   "id": 29,
+   "hash": "59738e9e4ff1a212108bf154fd0c183f4534d015",
+   "faces": 8848,
+   "vertices": 4420,
+   "size_mm": [
+    93.55,
+    77.15,
+    13.674
+   ],
+   "watertight": true,
+   "decimation_dev_mm": 0.0,
+   "winding_consistent": true,
+   "used_by": [
+    "9k-noknob-096-wireless/top"
+   ]
+  }
+ ],
+ "missing_variants": []
+}

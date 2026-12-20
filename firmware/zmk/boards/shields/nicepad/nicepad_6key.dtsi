@@ -1,0 +1,50 @@
+/*
+ * 6-key NICE!PAD: layer key on top + 2 rows of 3.
+ *   [0]
+ *   [1] [2] [3]
+ *   [4] [5] [6]
+ * Same wiring as the 9-key minus its bottom row.
+ */
+
+/ {
+    kscan0: kscan {
+        compatible = "zmk,kscan-gpio-direct";
+        wakeup-source;
+        input-gpios
+            = NICEPAD_KEY(4)   /* [0]  layer key / knob push  D4  P0.22 */
+            , NICEPAD_KEY(5)   /* [1]  row 1 left             D5  P0.24 */
+            , NICEPAD_KEY(6)   /* [2]  row 1 middle           D6  P1.00 */
+            , NICEPAD_KEY(15)  /* [3]  row 1 right            D15 P1.13 */
+            , NICEPAD_KEY(7)   /* [4]  row 2 left             D7  P0.11 */
+            , NICEPAD_KEY(14)  /* [5]  row 2 middle           D14 P1.11 */
+            , NICEPAD_KEY(16)  /* [6]  row 2 right            D16 P0.10 */
+            ;
+    };
+
+    default_transform: keymap_transform {
+        compatible = "zmk,matrix-transform";
+        columns = <7>;
+        rows = <1>;
+        map = <
+            RC(0,0)
+            RC(0,1) RC(0,2) RC(0,3)
+            RC(0,4) RC(0,5) RC(0,6)
+        >;
+    };
+
+    physical_layout0: physical_layout_0 {
+        compatible = "zmk,physical-layout";
+        display-name = "NICE!PAD 6";
+        kscan = <&kscan0>;
+        transform = <&default_transform>;
+        keys
+            = <&key_physical_attrs 100 100   0   0 0 0 0>
+            , <&key_physical_attrs 100 100   0 100 0 0 0>
+            , <&key_physical_attrs 100 100 100 100 0 0 0>
+            , <&key_physical_attrs 100 100 200 100 0 0 0>
+            , <&key_physical_attrs 100 100   0 200 0 0 0>
+            , <&key_physical_attrs 100 100 100 200 0 0 0>
+            , <&key_physical_attrs 100 100 200 200 0 0 0>
+            ;
+    };
+};

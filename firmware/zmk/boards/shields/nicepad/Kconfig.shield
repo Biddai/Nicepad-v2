@@ -1,0 +1,18 @@
+# NICE!PAD v2 wireless shields (nice!nano v2 / clone).
+#   nicepad6_noknob 6-key (+ layer key), no knob
+#   nicepad6_knob  6-key, layer key is the knob push switch, + rotary encoder
+#   nicepad9_noknob 9-key (+ layer key), no knob
+#   nicepad9_knob  9-key, layer key is the knob push switch, + rotary encoder
+# The OLED defaults to 0.96" 128x64. Add the nicepad_oled_091 shield for a 0.91" 128x32.
+
+config SHIELD_NICEPAD6_NOKNOB
+    def_bool $(shields_list_contains,nicepad6_noknob)
+
+config SHIELD_NICEPAD6_KNOB
+    def_bool $(shields_list_contains,nicepad6_knob)
+
+config SHIELD_NICEPAD9_NOKNOB
+    def_bool $(shields_list_contains,nicepad9_noknob)
+
+config SHIELD_NICEPAD9_KNOB
+    def_bool $(shields_list_contains,nicepad9_knob)

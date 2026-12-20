@@ -1,0 +1,2 @@
+/* NICE!PAD 6-key, no knob. Layers are in nicepad6_keymap.dtsi. */
+#include "nicepad6_keymap.dtsi"

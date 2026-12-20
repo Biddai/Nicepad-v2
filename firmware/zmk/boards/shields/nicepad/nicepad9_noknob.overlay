@@ -1,0 +1,2 @@
+#include "nicepad_common.dtsi"
+#include "nicepad_9key.dtsi"

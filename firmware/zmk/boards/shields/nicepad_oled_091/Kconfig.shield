@@ -1,0 +1,4 @@
+# Add-on shield: switches the NICE!PAD OLED from 0.96" 128x64 to 0.91" 128x32.
+# Use it after the main shield, e.g. `shield: nicepad9 nicepad_oled_091`.
+config SHIELD_NICEPAD_OLED_091
+    def_bool $(shields_list_contains,nicepad_oled_091)

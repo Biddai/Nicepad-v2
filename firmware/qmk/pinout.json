@@ -1,0 +1,423 @@
+{
+  "_comment": "Generated from firmware/qmk/keyboards/*/keyboard.json. Positions are as seen from the FRONT of the NICE!PAD (wiring from underneath is mirrored). Every switch goes between its GPIO and GND (direct pins, no diodes, no matrix). Rows/cols are the QMK matrix positions. All four boards use the same pins: the 6-key is the 9-key without its bottom row, and the knob boards add encoder A/B on GP5/GP6 (the knob push replaces the layer key on GP7).",
+  "controller": "RP2040-Zero (Waveshare 'Pi Pico Zero'), QMK development_board promicro_rp2040",
+  "ground": "All switches, the OLED GND and the knob GND/C pin go to the GND bus; one wire from the bus to the Zero's GND.",
+  "keyboards": {
+    "nicepad": {
+      "variants": [
+        "6k-noknob-096-wired",
+        "6k-noknob-091-wired"
+      ],
+      "keymaps": {
+        "vial": "0.96in 128x64 SSD1306",
+        "vial_091": "0.91in 128x32 SSD1306"
+      },
+      "usb": {
+        "vid": "0x5049",
+        "pid": "0x0001"
+      },
+      "switches": [
+        {
+          "name": "layer key",
+          "matrix": [
+            0,
+            0
+          ],
+          "position": "top left, above the key grid",
+          "gpio": "GP7"
+        },
+        {
+          "name": "key 1",
+          "matrix": [
+            1,
+            0
+          ],
+          "position": "top row, left",
+          "gpio": "GP8"
+        },
+        {
+          "name": "key 2",
+          "matrix": [
+            1,
+            1
+          ],
+          "position": "top row, middle",
+          "gpio": "GP11"
+        },
+        {
+          "name": "key 3",
+          "matrix": [
+            1,
+            2
+          ],
+          "position": "top row, right",
+          "gpio": "GP14"
+        },
+        {
+          "name": "key 4",
+          "matrix": [
+            2,
+            0
+          ],
+          "position": "bottom row, left",
+          "gpio": "GP9"
+        },
+        {
+          "name": "key 5",
+          "matrix": [
+            2,
+            1
+          ],
+          "position": "bottom row, middle",
+          "gpio": "GP12"
+        },
+        {
+          "name": "key 6",
+          "matrix": [
+            2,
+            2
+          ],
+          "position": "bottom row, right",
+          "gpio": "GP15"
+        }
+      ],
+      "oled": {
+        "sda": "GP2",
+        "scl": "GP3",
+        "vcc": "3V3",
+        "gnd": "GND",
+        "driver": "SSD1306 I2C"
+      },
+      "encoder": null
+    },
+    "nicepadknob": {
+      "variants": [
+        "6k-knob-096-wired",
+        "6k-knob-091-wired"
+      ],
+      "keymaps": {
+        "vial": "0.96in 128x64 SSD1306",
+        "vial_091": "0.91in 128x32 SSD1306"
+      },
+      "usb": {
+        "vid": "0x5049",
+        "pid": "0x0002"
+      },
+      "switches": [
+        {
+          "name": "knob push (layer key)",
+          "matrix": [
+            0,
+            0
+          ],
+          "position": "rotary encoder SW",
+          "gpio": "GP7"
+        },
+        {
+          "name": "key 1",
+          "matrix": [
+            1,
+            0
+          ],
+          "position": "top row, left",
+          "gpio": "GP8"
+        },
+        {
+          "name": "key 2",
+          "matrix": [
+            1,
+            1
+          ],
+          "position": "top row, middle",
+          "gpio": "GP11"
+        },
+        {
+          "name": "key 3",
+          "matrix": [
+            1,
+            2
+          ],
+          "position": "top row, right",
+          "gpio": "GP14"
+        },
+        {
+          "name": "key 4",
+          "matrix": [
+            2,
+            0
+          ],
+          "position": "bottom row, left",
+          "gpio": "GP9"
+        },
+        {
+          "name": "key 5",
+          "matrix": [
+            2,
+            1
+          ],
+          "position": "bottom row, middle",
+          "gpio": "GP12"
+        },
+        {
+          "name": "key 6",
+          "matrix": [
+            2,
+            2
+          ],
+          "position": "bottom row, right",
+          "gpio": "GP15"
+        }
+      ],
+      "oled": {
+        "sda": "GP2",
+        "scl": "GP3",
+        "vcc": "3V3",
+        "gnd": "GND",
+        "driver": "SSD1306 I2C"
+      },
+      "encoder": {
+        "a_clk": "GP5",
+        "b_dt": "GP6",
+        "button_sw": "GP7",
+        "resolution": 4,
+        "c_gnd": "GND bus",
+        "note": "SW/DT/CLK = GP7/GP6/GP5, three consecutive pins in the KY-040 header order. Swap pin_a/pin_b in keyboard.json if the knob turns the wrong way. The push switch is the layer key."
+      }
+    },
+    "nicepadxl": {
+      "variants": [
+        "9k-noknob-096-wired",
+        "9k-noknob-091-wired"
+      ],
+      "keymaps": {
+        "vial": "0.96in 128x64 SSD1306",
+        "vial_091": "0.91in 128x32 SSD1306"
+      },
+      "usb": {
+        "vid": "0x5049",
+        "pid": "0x0003"
+      },
+      "switches": [
+        {
+          "name": "layer key",
+          "matrix": [
+            0,
+            0
+          ],
+          "position": "top left, above the key grid",
+          "gpio": "GP7"
+        },
+        {
+          "name": "key 1",
+          "matrix": [
+            1,
+            0
+          ],
+          "position": "top row, left",
+          "gpio": "GP8"
+        },
+        {
+          "name": "key 2",
+          "matrix": [
+            1,
+            1
+          ],
+          "position": "top row, middle",
+          "gpio": "GP11"
+        },
+        {
+          "name": "key 3",
+          "matrix": [
+            1,
+            2
+          ],
+          "position": "top row, right",
+          "gpio": "GP14"
+        },
+        {
+          "name": "key 4",
+          "matrix": [
+            2,
+            0
+          ],
+          "position": "middle row, left",
+          "gpio": "GP9"
+        },
+        {
+          "name": "key 5",
+          "matrix": [
+            2,
+            1
+          ],
+          "position": "middle row, middle",
+          "gpio": "GP12"
+        },
+        {
+          "name": "key 6",
+          "matrix": [
+            2,
+            2
+          ],
+          "position": "middle row, right",
+          "gpio": "GP15"
+        },
+        {
+          "name": "key 7",
+          "matrix": [
+            3,
+            0
+          ],
+          "position": "bottom row, left",
+          "gpio": "GP10"
+        },
+        {
+          "name": "key 8",
+          "matrix": [
+            3,
+            1
+          ],
+          "position": "bottom row, middle",
+          "gpio": "GP13"
+        },
+        {
+          "name": "key 9",
+          "matrix": [
+            3,
+            2
+          ],
+          "position": "bottom row, right",
+          "gpio": "GP26"
+        }
+      ],
+      "oled": {
+        "sda": "GP2",
+        "scl": "GP3",
+        "vcc": "3V3",
+        "gnd": "GND",
+        "driver": "SSD1306 I2C"
+      },
+      "encoder": null
+    },
+    "nicepadxlnob": {
+      "variants": [
+        "9k-knob-096-wired",
+        "9k-knob-091-wired"
+      ],
+      "keymaps": {
+        "vial": "0.96in 128x64 SSD1306",
+        "vial_091": "0.91in 128x32 SSD1306"
+      },
+      "usb": {
+        "vid": "0x5049",
+        "pid": "0x0004"
+      },
+      "switches": [
+        {
+          "name": "knob push (layer key)",
+          "matrix": [
+            0,
+            0
+          ],
+          "position": "rotary encoder SW",
+          "gpio": "GP7"
+        },
+        {
+          "name": "key 1",
+          "matrix": [
+            1,
+            0
+          ],
+          "position": "top row, left",
+          "gpio": "GP8"
+        },
+        {
+          "name": "key 2",
+          "matrix": [
+            1,
+            1
+          ],
+          "position": "top row, middle",
+          "gpio": "GP11"
+        },
+        {
+          "name": "key 3",
+          "matrix": [
+            1,
+            2
+          ],
+          "position": "top row, right",
+          "gpio": "GP14"
+        },
+        {
+          "name": "key 4",
+          "matrix": [
+            2,
+            0
+          ],
+          "position": "middle row, left",
+          "gpio": "GP9"
+        },
+        {
+          "name": "key 5",
+          "matrix": [
+            2,
+            1
+          ],
+          "position": "middle row, middle",
+          "gpio": "GP12"
+        },
+        {
+          "name": "key 6",
+          "matrix": [
+            2,
+            2
+          ],
+          "position": "middle row, right",
+          "gpio": "GP15"
+        },
+        {
+          "name": "key 7",
+          "matrix": [
+            3,
+            0
+          ],
+          "position": "bottom row, left",
+          "gpio": "GP10"
+        },
+        {
+          "name": "key 8",
+          "matrix": [
+            3,
+            1
+          ],
+          "position": "bottom row, middle",
+          "gpio": "GP13"
+        },
+        {
+          "name": "key 9",
+          "matrix": [
+            3,
+            2
+          ],
+          "position": "bottom row, right",
+          "gpio": "GP26"
+        }
+      ],
+      "oled": {
+        "sda": "GP2",
+        "scl": "GP3",
+        "vcc": "3V3",
+        "gnd": "GND",
+        "driver": "SSD1306 I2C"
+      },
+      "encoder": {
+        "a_clk": "GP5",
+        "b_dt": "GP6",
+        "button_sw": "GP7",
+        "resolution": 4,
+        "c_gnd": "GND bus",
+        "note": "SW/DT/CLK = GP7/GP6/GP5, three consecutive pins in the KY-040 header order. Swap pin_a/pin_b in keyboard.json if the knob turns the wrong way. The push switch is the layer key."
+      }
+    }
+  }
+}

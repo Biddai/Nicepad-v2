@@ -1,0 +1,74 @@
+/*
+ * NICE!PAD 9-key keymap.  Layout:
+ *   [layer]
+ *   [1] [2] [3]
+ *   [4] [5] [6]
+ *   [7] [8] [9]
+ * The top key cycles Base -> Layer 2 -> Layer 3 -> Layer 4 -> BT -> Base.
+ * Layer names are shown on the OLED and can be renamed in ZMK Studio.
+ * On knob boards the top key is the knob's push switch and the knob turns
+ * the volume up/down (nicepad9_noknob.keymap and nicepad9_knob.keymap include this file).
+ */
+
+#include "nicepad_keymap_common.h"
+
+/ {
+    keymap {
+        compatible = "zmk,keymap";
+
+        default_layer {
+            display-name = "Base";
+            bindings = <
+                &to 1
+                &kp N1  &kp N2  &kp N3
+                &kp N4  &kp N5  &kp N6
+                &kp N7  &kp N8  &kp N9
+            >;
+            NICEPAD_KNOB_BINDING(C_VOL_UP, C_VOL_DN)
+        };
+
+        layer_2 {
+            display-name = "Layer 2";
+            bindings = <
+                &to 2
+                &kp N1  &kp N2  &kp N3
+                &kp N4  &kp N5  &kp N6
+                &kp N7  &kp N8  &kp N9
+            >;
+            NICEPAD_KNOB_BINDING(C_VOL_UP, C_VOL_DN)
+        };
+
+        layer_3 {
+            display-name = "Layer 3";
+            bindings = <
+                &to 3
+                &kp N1  &kp N2  &kp N3
+                &kp N4  &kp N5  &kp N6
+                &kp N7  &kp N8  &kp N9
+            >;
+            NICEPAD_KNOB_BINDING(C_VOL_UP, C_VOL_DN)
+        };
+
+        layer_4 {
+            display-name = "Layer 4";
+            bindings = <
+                &to 4
+                &kp N1  &kp N2  &kp N3
+                &kp N4  &kp N5  &kp N6
+                &kp N7  &kp N8  &kp N9
+            >;
+            NICEPAD_KNOB_BINDING(C_VOL_UP, C_VOL_DN)
+        };
+
+        bt_settings {
+            display-name = "BT";
+            bindings = <
+                &to 0
+                &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2
+                &bt BT_SEL 3  &bt BT_SEL 4  &bt BT_CLR
+                &bt BT_PRV    &bt BT_NXT    &bt BT_CLR_ALL
+            >;
+            NICEPAD_KNOB_BINDING(C_VOL_UP, C_VOL_DN)
+        };
+    };
+};

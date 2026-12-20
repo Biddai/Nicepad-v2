@@ -1,0 +1,12 @@
+/*
+ * 0.91" 128x32 SSD1306 add-on for the NICE!PAD v2 shields.
+ * Must be listed after nicepad6/nicepad6_knob/nicepad9/nicepad9_knob so it
+ * overrides the 128x64 defaults from nicepad_common.dtsi.
+ * Same I2C pins (SDA D2 / P0.17, SCL D3 / P0.20) and same 180 degree rotation.
+ */
+
+&oled {
+    height = <32>;
+    multiplex-ratio = <31>;
+    com-sequential;
+};

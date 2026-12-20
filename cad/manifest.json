@@ -1,0 +1,1410 @@
+{
+ "6k-knob-091-wired": {
+  "doc": "Nicepad 6-key MASTER",
+  "config": "Wired + Knob",
+  "orientation": "as modelled, component (native) coordinates, mm; bottom underside lies on -Z",
+  "parts": {
+   "top": {
+    "body": "Top Case/Top Case Thread",
+    "volume_cm3": 33.4555,
+    "area_cm2": 152.867,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -50.282,
+     -38.575,
+     6.341
+    ],
+    "bbox_max_mm": [
+     24.842,
+     38.575,
+     24.382
+    ],
+    "stl": "6k-knob-091-wired/top.stl",
+    "step": "6k-knob-091-wired/top.step",
+    "stl_bytes": 165884
+   },
+   "oled_retainer": {
+    "body": "Top Case/OLED Retainer",
+    "volume_cm3": 2.3846,
+    "area_cm2": 18.582,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -47.283,
+     -5.05,
+     11.246
+    ],
+    "bbox_max_mm": [
+     -24.632,
+     31.15,
+     19.561
+    ],
+    "stl": "6k-knob-091-wired/oled_retainer.stl",
+    "step": "6k-knob-091-wired/oled_retainer.step",
+    "stl_bytes": 91684
+   },
+   "plate": {
+    "body": "Plate/Body11",
+    "volume_cm3": 3.1667,
+    "area_cm2": 44.448,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -19.739,
+     -36.05,
+     7.181
+    ],
+    "bbox_max_mm": [
+     18.422,
+     36.05,
+     14.838
+    ],
+    "stl": "6k-knob-091-wired/plate.stl",
+    "step": "6k-knob-091-wired/plate.step",
+    "stl_bytes": 291884
+   },
+   "bottom": {
+    "body": "Bottom Case/Body1",
+    "volume_cm3": 27.4132,
+    "area_cm2": 153.197,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -48.514,
+     -36.575,
+     -0.3
+    ],
+    "bbox_max_mm": [
+     21.815,
+     36.575,
+     12.637
+    ],
+    "stl": "6k-knob-091-wired/bottom.stl",
+    "step": "6k-knob-091-wired/bottom.step",
+    "stl_bytes": 173884
+   }
+  },
+  "skipped_bodies": []
+ },
+ "6k-knob-091-wireless": {
+  "doc": "Nicepad 6-key MASTER",
+  "config": "Wireless + Knob",
+  "orientation": "as modelled, component (native) coordinates, mm; bottom underside lies on -Z",
+  "parts": {
+   "top": {
+    "body": "Top Case/Top Case Thread",
+    "volume_cm3": 33.4555,
+    "area_cm2": 152.867,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -50.282,
+     -38.575,
+     7.341
+    ],
+    "bbox_max_mm": [
+     24.842,
+     38.575,
+     25.382
+    ],
+    "stl": "6k-knob-091-wireless/top.stl",
+    "step": "6k-knob-091-wireless/top.step",
+    "stl_bytes": 165884
+   },
+   "oled_retainer": {
+    "body": "Top Case/OLED Retainer",
+    "volume_cm3": 2.3846,
+    "area_cm2": 18.582,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -47.283,
+     -5.05,
+     12.246
+    ],
+    "bbox_max_mm": [
+     -24.632,
+     31.15,
+     20.561
+    ],
+    "stl": "6k-knob-091-wireless/oled_retainer.stl",
+    "step": "6k-knob-091-wireless/oled_retainer.step",
+    "stl_bytes": 91684
+   },
+   "plate": {
+    "body": "Plate/Body11",
+    "volume_cm3": 3.1667,
+    "area_cm2": 44.448,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -19.739,
+     -36.05,
+     8.181
+    ],
+    "bbox_max_mm": [
+     18.422,
+     36.05,
+     15.838
+    ],
+    "stl": "6k-knob-091-wireless/plate.stl",
+    "step": "6k-knob-091-wireless/plate.step",
+    "stl_bytes": 291884
+   },
+   "bottom": {
+    "body": "Bottom Case/Body1",
+    "volume_cm3": 24.7588,
+    "area_cm2": 164.765,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -48.514,
+     -36.575,
+     -0.3
+    ],
+    "bbox_max_mm": [
+     21.874,
+     36.575,
+     13.636
+    ],
+    "stl": "6k-knob-091-wireless/bottom.stl",
+    "step": "6k-knob-091-wireless/bottom.step",
+    "stl_bytes": 419384
+   }
+  },
+  "skipped_bodies": []
+ },
+ "6k-knob-096-wired": {
+  "doc": "Nicepad 6-key MASTER",
+  "config": "Wired + Knob 0.96",
+  "orientation": "as modelled, component (native) coordinates, mm; bottom underside lies on -Z",
+  "parts": {
+   "top": {
+    "body": "Top Case/Top Case Thread",
+    "volume_cm3": 30.8071,
+    "area_cm2": 152.128,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -50.282,
+     -38.575,
+     6.341
+    ],
+    "bbox_max_mm": [
+     24.842,
+     38.575,
+     24.382
+    ],
+    "stl": "6k-knob-096-wired/top.stl",
+    "step": "6k-knob-096-wired/top.step",
+    "stl_bytes": 494884
+   },
+   "oled_retainer": {
+    "body": "Top Case/OLED Retainer",
+    "volume_cm3": 2.1455,
+    "area_cm2": 17.56,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -44.688,
+     -2.999,
+     11.025
+    ],
+    "bbox_max_mm": [
+     -20.951,
+     29.801,
+     16.368
+    ],
+    "stl": "6k-knob-096-wired/oled_retainer.stl",
+    "step": "6k-knob-096-wired/oled_retainer.step",
+    "stl_bytes": 96284
+   },
+   "plate": {
+    "body": "Plate/Body11",
+    "volume_cm3": 3.1667,
+    "area_cm2": 44.448,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -19.739,
+     -36.05,
+     7.181
+    ],
+    "bbox_max_mm": [
+     18.422,
+     36.05,
+     14.838
+    ],
+    "stl": "6k-knob-096-wired/plate.stl",
+    "step": "6k-knob-096-wired/plate.step",
+    "stl_bytes": 291884
+   },
+   "bottom": {
+    "body": "Bottom Case/Body1",
+    "volume_cm3": 27.4132,
+    "area_cm2": 153.197,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -48.514,
+     -36.575,
+     -0.3
+    ],
+    "bbox_max_mm": [
+     21.815,
+     36.575,
+     12.637
+    ],
+    "stl": "6k-knob-096-wired/bottom.stl",
+    "step": "6k-knob-096-wired/bottom.step",
+    "stl_bytes": 173884
+   }
+  },
+  "skipped_bodies": []
+ },
+ "6k-knob-096-wireless": {
+  "doc": "Nicepad 6-key MASTER",
+  "config": "Wireless + Knob 0.96",
+  "orientation": "as modelled, component (native) coordinates, mm; bottom underside lies on -Z",
+  "parts": {
+   "top": {
+    "body": "Top Case/Top Case Thread",
+    "volume_cm3": 30.8071,
+    "area_cm2": 152.128,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -50.282,
+     -38.575,
+     7.341
+    ],
+    "bbox_max_mm": [
+     24.842,
+     38.575,
+     25.382
+    ],
+    "stl": "6k-knob-096-wireless/top.stl",
+    "step": "6k-knob-096-wireless/top.step",
+    "stl_bytes": 494884
+   },
+   "oled_retainer": {
+    "body": "Top Case/OLED Retainer",
+    "volume_cm3": 2.1455,
+    "area_cm2": 17.56,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -44.688,
+     -2.999,
+     12.025
+    ],
+    "bbox_max_mm": [
+     -20.951,
+     29.801,
+     17.368
+    ],
+    "stl": "6k-knob-096-wireless/oled_retainer.stl",
+    "step": "6k-knob-096-wireless/oled_retainer.step",
+    "stl_bytes": 96284
+   },
+   "plate": {
+    "body": "Plate/Body11",
+    "volume_cm3": 3.1667,
+    "area_cm2": 44.448,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -19.739,
+     -36.05,
+     8.181
+    ],
+    "bbox_max_mm": [
+     18.422,
+     36.05,
+     15.838
+    ],
+    "stl": "6k-knob-096-wireless/plate.stl",
+    "step": "6k-knob-096-wireless/plate.step",
+    "stl_bytes": 291884
+   },
+   "bottom": {
+    "body": "Bottom Case/Body1",
+    "volume_cm3": 24.7588,
+    "area_cm2": 164.765,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -48.514,
+     -36.575,
+     -0.3
+    ],
+    "bbox_max_mm": [
+     21.874,
+     36.575,
+     13.636
+    ],
+    "stl": "6k-knob-096-wireless/bottom.stl",
+    "step": "6k-knob-096-wireless/bottom.step",
+    "stl_bytes": 419384
+   }
+  },
+  "skipped_bodies": []
+ },
+ "6k-noknob-091-wired": {
+  "doc": "Nicepad 6-key MASTER",
+  "config": "Wired",
+  "orientation": "as modelled, component (native) coordinates, mm; bottom underside lies on -Z",
+  "parts": {
+   "top": {
+    "body": "Top Case/Top Case Thread",
+    "volume_cm3": 30.6066,
+    "area_cm2": 149.763,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -50.282,
+     -38.575,
+     6.341
+    ],
+    "bbox_max_mm": [
+     24.842,
+     38.575,
+     24.382
+    ],
+    "stl": "6k-noknob-091-wired/top.stl",
+    "step": "6k-noknob-091-wired/top.step",
+    "stl_bytes": 131384
+   },
+   "oled_retainer": {
+    "body": "Top Case/OLED Retainer",
+    "volume_cm3": 2.3846,
+    "area_cm2": 18.582,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -47.283,
+     -5.05,
+     11.246
+    ],
+    "bbox_max_mm": [
+     -24.632,
+     31.15,
+     19.561
+    ],
+    "stl": "6k-noknob-091-wired/oled_retainer.stl",
+    "step": "6k-noknob-091-wired/oled_retainer.step",
+    "stl_bytes": 91684
+   },
+   "plate": {
+    "body": "Plate/Body2",
+    "volume_cm3": 4.4951,
+    "area_cm2": 57.844,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -45.208,
+     -36.05,
+     7.181
+    ],
+    "bbox_max_mm": [
+     18.422,
+     36.05,
+     16.356
+    ],
+    "stl": "6k-noknob-091-wired/plate.stl",
+    "step": "6k-noknob-091-wired/plate.step",
+    "stl_bytes": 415084
+   },
+   "bottom": {
+    "body": "Bottom Case/Body1",
+    "volume_cm3": 32.201,
+    "area_cm2": 148.429,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -48.514,
+     -36.575,
+     -0.3
+    ],
+    "bbox_max_mm": [
+     21.815,
+     36.575,
+     12.637
+    ],
+    "stl": "6k-noknob-091-wired/bottom.stl",
+    "step": "6k-noknob-091-wired/bottom.step",
+    "stl_bytes": 157884
+   }
+  },
+  "skipped_bodies": []
+ },
+ "6k-noknob-091-wireless": {
+  "doc": "Nicepad 6-key MASTER",
+  "config": "Wireless",
+  "orientation": "as modelled, component (native) coordinates, mm; bottom underside lies on -Z",
+  "parts": {
+   "top": {
+    "body": "Top Case/Top Case Thread",
+    "volume_cm3": 30.6066,
+    "area_cm2": 149.763,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -50.282,
+     -38.575,
+     7.341
+    ],
+    "bbox_max_mm": [
+     24.842,
+     38.575,
+     25.382
+    ],
+    "stl": "6k-noknob-091-wireless/top.stl",
+    "step": "6k-noknob-091-wireless/top.step",
+    "stl_bytes": 131384
+   },
+   "oled_retainer": {
+    "body": "Top Case/OLED Retainer",
+    "volume_cm3": 2.3846,
+    "area_cm2": 18.582,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -47.283,
+     -5.05,
+     12.246
+    ],
+    "bbox_max_mm": [
+     -24.632,
+     31.15,
+     20.561
+    ],
+    "stl": "6k-noknob-091-wireless/oled_retainer.stl",
+    "step": "6k-noknob-091-wireless/oled_retainer.step",
+    "stl_bytes": 91684
+   },
+   "plate": {
+    "body": "Plate/Body2",
+    "volume_cm3": 4.4951,
+    "area_cm2": 57.844,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -45.208,
+     -36.05,
+     8.181
+    ],
+    "bbox_max_mm": [
+     18.422,
+     36.05,
+     17.356
+    ],
+    "stl": "6k-noknob-091-wireless/plate.stl",
+    "step": "6k-noknob-091-wireless/plate.step",
+    "stl_bytes": 415084
+   },
+   "bottom": {
+    "body": "Bottom Case/Body1",
+    "volume_cm3": 29.4353,
+    "area_cm2": 161.278,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -48.514,
+     -36.575,
+     -0.3
+    ],
+    "bbox_max_mm": [
+     21.874,
+     36.575,
+     13.636
+    ],
+    "stl": "6k-noknob-091-wireless/bottom.stl",
+    "step": "6k-noknob-091-wireless/bottom.step",
+    "stl_bytes": 403884
+   }
+  },
+  "skipped_bodies": []
+ },
+ "6k-noknob-096-wired": {
+  "doc": "Nicepad 6-key MASTER",
+  "config": "Wired 0.96",
+  "orientation": "as modelled, component (native) coordinates, mm; bottom underside lies on -Z",
+  "parts": {
+   "top": {
+    "body": "Top Case/Top Case Thread",
+    "volume_cm3": 27.9582,
+    "area_cm2": 149.024,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -50.282,
+     -38.575,
+     6.341
+    ],
+    "bbox_max_mm": [
+     24.842,
+     38.575,
+     24.382
+    ],
+    "stl": "6k-noknob-096-wired/top.stl",
+    "step": "6k-noknob-096-wired/top.step",
+    "stl_bytes": 460384
+   },
+   "oled_retainer": {
+    "body": "Top Case/OLED Retainer",
+    "volume_cm3": 2.1455,
+    "area_cm2": 17.56,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -44.688,
+     -2.999,
+     11.025
+    ],
+    "bbox_max_mm": [
+     -20.951,
+     29.801,
+     16.368
+    ],
+    "stl": "6k-noknob-096-wired/oled_retainer.stl",
+    "step": "6k-noknob-096-wired/oled_retainer.step",
+    "stl_bytes": 96284
+   },
+   "plate": {
+    "body": "Plate/Body2",
+    "volume_cm3": 4.4951,
+    "area_cm2": 57.844,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -45.208,
+     -36.05,
+     7.181
+    ],
+    "bbox_max_mm": [
+     18.422,
+     36.05,
+     16.356
+    ],
+    "stl": "6k-noknob-096-wired/plate.stl",
+    "step": "6k-noknob-096-wired/plate.step",
+    "stl_bytes": 415084
+   },
+   "bottom": {
+    "body": "Bottom Case/Body1",
+    "volume_cm3": 32.201,
+    "area_cm2": 148.429,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -48.514,
+     -36.575,
+     -0.3
+    ],
+    "bbox_max_mm": [
+     21.815,
+     36.575,
+     12.637
+    ],
+    "stl": "6k-noknob-096-wired/bottom.stl",
+    "step": "6k-noknob-096-wired/bottom.step",
+    "stl_bytes": 157884
+   }
+  },
+  "skipped_bodies": []
+ },
+ "6k-noknob-096-wireless": {
+  "doc": "Nicepad 6-key MASTER",
+  "config": "Wireless 0.96",
+  "orientation": "as modelled, component (native) coordinates, mm; bottom underside lies on -Z",
+  "parts": {
+   "top": {
+    "body": "Top Case/Top Case Thread",
+    "volume_cm3": 27.9582,
+    "area_cm2": 149.024,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -50.282,
+     -38.575,
+     7.341
+    ],
+    "bbox_max_mm": [
+     24.842,
+     38.575,
+     25.382
+    ],
+    "stl": "6k-noknob-096-wireless/top.stl",
+    "step": "6k-noknob-096-wireless/top.step",
+    "stl_bytes": 460384
+   },
+   "oled_retainer": {
+    "body": "Top Case/OLED Retainer",
+    "volume_cm3": 2.1455,
+    "area_cm2": 17.56,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -44.688,
+     -2.999,
+     12.025
+    ],
+    "bbox_max_mm": [
+     -20.951,
+     29.801,
+     17.368
+    ],
+    "stl": "6k-noknob-096-wireless/oled_retainer.stl",
+    "step": "6k-noknob-096-wireless/oled_retainer.step",
+    "stl_bytes": 96284
+   },
+   "plate": {
+    "body": "Plate/Body2",
+    "volume_cm3": 4.4951,
+    "area_cm2": 57.844,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -45.208,
+     -36.05,
+     8.181
+    ],
+    "bbox_max_mm": [
+     18.422,
+     36.05,
+     17.356
+    ],
+    "stl": "6k-noknob-096-wireless/plate.stl",
+    "step": "6k-noknob-096-wireless/plate.step",
+    "stl_bytes": 415084
+   },
+   "bottom": {
+    "body": "Bottom Case/Body1",
+    "volume_cm3": 29.4353,
+    "area_cm2": 161.278,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -48.514,
+     -36.575,
+     -0.3
+    ],
+    "bbox_max_mm": [
+     21.874,
+     36.575,
+     13.636
+    ],
+    "stl": "6k-noknob-096-wireless/bottom.stl",
+    "step": "6k-noknob-096-wireless/bottom.step",
+    "stl_bytes": 403884
+   }
+  },
+  "skipped_bodies": []
+ },
+ "9k-knob-091-wired": {
+  "doc": "Nicepad 9-key MASTER",
+  "config": "Wired + Knob",
+  "orientation": "as modelled, component (native) coordinates, mm; bottom underside lies on -Z",
+  "parts": {
+   "top": {
+    "body": "Top Case/Top Case Thread",
+    "volume_cm3": 37.9443,
+    "area_cm2": 170.512,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -50.282,
+     -38.575,
+     5.203
+    ],
+    "bbox_max_mm": [
+     43.858,
+     38.575,
+     24.382
+    ],
+    "stl": "9k-knob-091-wired/top.stl",
+    "step": "9k-knob-091-wired/top.step",
+    "stl_bytes": 156584
+   },
+   "oled_retainer": {
+    "body": "Top Case/OLED Retainer",
+    "volume_cm3": 2.3846,
+    "area_cm2": 18.582,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -47.283,
+     -5.05,
+     11.246
+    ],
+    "bbox_max_mm": [
+     -24.632,
+     31.15,
+     19.561
+    ],
+    "stl": "9k-knob-091-wired/oled_retainer.stl",
+    "step": "9k-knob-091-wired/oled_retainer.step",
+    "stl_bytes": 91684
+   },
+   "plate": {
+    "body": "Plate/Body11",
+    "volume_cm3": 4.5303,
+    "area_cm2": 62.691,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -19.739,
+     -36.05,
+     6.043
+    ],
+    "bbox_max_mm": [
+     37.438,
+     36.05,
+     14.838
+    ],
+    "stl": "9k-knob-091-wired/plate.stl",
+    "step": "9k-knob-091-wired/plate.step",
+    "stl_bytes": 446484
+   },
+   "bottom": {
+    "body": "Bottom Case/Body1",
+    "volume_cm3": 32.9502,
+    "area_cm2": 186.796,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -48.514,
+     -36.575,
+     -0.3
+    ],
+    "bbox_max_mm": [
+     40.831,
+     36.575,
+     12.637
+    ],
+    "stl": "9k-knob-091-wired/bottom.stl",
+    "step": "9k-knob-091-wired/bottom.step",
+    "stl_bytes": 212584
+   }
+  },
+  "skipped_bodies": []
+ },
+ "9k-knob-091-wireless": {
+  "doc": "Nicepad 9-key MASTER",
+  "config": "Wireless + Knob",
+  "orientation": "as modelled, component (native) coordinates, mm; bottom underside lies on -Z",
+  "parts": {
+   "top": {
+    "body": "Top Case/Top Case Thread",
+    "volume_cm3": 37.9443,
+    "area_cm2": 170.512,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -50.282,
+     -38.575,
+     6.203
+    ],
+    "bbox_max_mm": [
+     43.858,
+     38.575,
+     25.382
+    ],
+    "stl": "9k-knob-091-wireless/top.stl",
+    "step": "9k-knob-091-wireless/top.step",
+    "stl_bytes": 156584
+   },
+   "oled_retainer": {
+    "body": "Top Case/OLED Retainer",
+    "volume_cm3": 2.3846,
+    "area_cm2": 18.582,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -47.283,
+     -5.05,
+     12.246
+    ],
+    "bbox_max_mm": [
+     -24.632,
+     31.15,
+     20.561
+    ],
+    "stl": "9k-knob-091-wireless/oled_retainer.stl",
+    "step": "9k-knob-091-wireless/oled_retainer.step",
+    "stl_bytes": 91684
+   },
+   "plate": {
+    "body": "Plate/Body11",
+    "volume_cm3": 4.5303,
+    "area_cm2": 62.691,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -19.739,
+     -36.05,
+     7.043
+    ],
+    "bbox_max_mm": [
+     37.438,
+     36.05,
+     15.838
+    ],
+    "stl": "9k-knob-091-wireless/plate.stl",
+    "step": "9k-knob-091-wireless/plate.step",
+    "stl_bytes": 446484
+   },
+   "bottom": {
+    "body": "Bottom Case/Body1",
+    "volume_cm3": 30.6651,
+    "area_cm2": 199.609,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -48.514,
+     -36.575,
+     -0.3
+    ],
+    "bbox_max_mm": [
+     40.89,
+     36.575,
+     13.636
+    ],
+    "stl": "9k-knob-091-wireless/bottom.stl",
+    "step": "9k-knob-091-wireless/bottom.step",
+    "stl_bytes": 577384
+   }
+  },
+  "skipped_bodies": []
+ },
+ "9k-knob-096-wired": {
+  "doc": "Nicepad 9-key MASTER",
+  "config": "Wired + Knob 0.96",
+  "orientation": "as modelled, component (native) coordinates, mm; bottom underside lies on -Z",
+  "parts": {
+   "top": {
+    "body": "Top Case/Top Case Thread",
+    "volume_cm3": 35.2959,
+    "area_cm2": 169.773,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -50.282,
+     -38.575,
+     5.203
+    ],
+    "bbox_max_mm": [
+     43.858,
+     38.575,
+     24.382
+    ],
+    "stl": "9k-knob-096-wired/top.stl",
+    "step": "9k-knob-096-wired/top.step",
+    "stl_bytes": 477584
+   },
+   "oled_retainer": {
+    "body": "Top Case/OLED Retainer",
+    "volume_cm3": 2.1455,
+    "area_cm2": 17.56,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -44.688,
+     -2.999,
+     11.025
+    ],
+    "bbox_max_mm": [
+     -20.951,
+     29.801,
+     16.368
+    ],
+    "stl": "9k-knob-096-wired/oled_retainer.stl",
+    "step": "9k-knob-096-wired/oled_retainer.step",
+    "stl_bytes": 96284
+   },
+   "plate": {
+    "body": "Plate/Body11",
+    "volume_cm3": 4.5303,
+    "area_cm2": 62.691,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -19.739,
+     -36.05,
+     6.043
+    ],
+    "bbox_max_mm": [
+     37.438,
+     36.05,
+     14.838
+    ],
+    "stl": "9k-knob-096-wired/plate.stl",
+    "step": "9k-knob-096-wired/plate.step",
+    "stl_bytes": 446484
+   },
+   "bottom": {
+    "body": "Bottom Case/Body1",
+    "volume_cm3": 32.9502,
+    "area_cm2": 186.796,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -48.514,
+     -36.575,
+     -0.3
+    ],
+    "bbox_max_mm": [
+     40.831,
+     36.575,
+     12.637
+    ],
+    "stl": "9k-knob-096-wired/bottom.stl",
+    "step": "9k-knob-096-wired/bottom.step",
+    "stl_bytes": 212584
+   }
+  },
+  "skipped_bodies": []
+ },
+ "9k-knob-096-wireless": {
+  "doc": "Nicepad 9-key MASTER",
+  "config": "Wireless + Knob 0.96",
+  "orientation": "as modelled, component (native) coordinates, mm; bottom underside lies on -Z",
+  "parts": {
+   "top": {
+    "body": "Top Case/Top Case Thread",
+    "volume_cm3": 35.2959,
+    "area_cm2": 169.773,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -50.282,
+     -38.575,
+     6.203
+    ],
+    "bbox_max_mm": [
+     43.858,
+     38.575,
+     25.382
+    ],
+    "stl": "9k-knob-096-wireless/top.stl",
+    "step": "9k-knob-096-wireless/top.step",
+    "stl_bytes": 477584
+   },
+   "oled_retainer": {
+    "body": "Top Case/OLED Retainer",
+    "volume_cm3": 2.1455,
+    "area_cm2": 17.56,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -44.688,
+     -2.999,
+     12.025
+    ],
+    "bbox_max_mm": [
+     -20.951,
+     29.801,
+     17.368
+    ],
+    "stl": "9k-knob-096-wireless/oled_retainer.stl",
+    "step": "9k-knob-096-wireless/oled_retainer.step",
+    "stl_bytes": 96284
+   },
+   "plate": {
+    "body": "Plate/Body11",
+    "volume_cm3": 4.5303,
+    "area_cm2": 62.691,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -19.739,
+     -36.05,
+     7.043
+    ],
+    "bbox_max_mm": [
+     37.438,
+     36.05,
+     15.838
+    ],
+    "stl": "9k-knob-096-wireless/plate.stl",
+    "step": "9k-knob-096-wireless/plate.step",
+    "stl_bytes": 446484
+   },
+   "bottom": {
+    "body": "Bottom Case/Body1",
+    "volume_cm3": 30.6651,
+    "area_cm2": 199.609,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -48.514,
+     -36.575,
+     -0.3
+    ],
+    "bbox_max_mm": [
+     40.89,
+     36.575,
+     13.636
+    ],
+    "stl": "9k-knob-096-wireless/bottom.stl",
+    "step": "9k-knob-096-wireless/bottom.step",
+    "stl_bytes": 577384
+   }
+  },
+  "skipped_bodies": []
+ },
+ "9k-noknob-091-wired": {
+  "doc": "Nicepad 9-key MASTER",
+  "config": "Wired",
+  "orientation": "as modelled, component (native) coordinates, mm; bottom underside lies on -Z",
+  "parts": {
+   "top": {
+    "body": "Top Case/Top Case Thread",
+    "volume_cm3": 35.0954,
+    "area_cm2": 167.408,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -50.282,
+     -38.575,
+     5.203
+    ],
+    "bbox_max_mm": [
+     43.858,
+     38.575,
+     24.382
+    ],
+    "stl": "9k-noknob-091-wired/top.stl",
+    "step": "9k-noknob-091-wired/top.step",
+    "stl_bytes": 123784
+   },
+   "oled_retainer": {
+    "body": "Top Case/OLED Retainer",
+    "volume_cm3": 2.3846,
+    "area_cm2": 18.582,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -47.283,
+     -5.05,
+     11.246
+    ],
+    "bbox_max_mm": [
+     -24.632,
+     31.15,
+     19.561
+    ],
+    "stl": "9k-noknob-091-wired/oled_retainer.stl",
+    "step": "9k-noknob-091-wired/oled_retainer.step",
+    "stl_bytes": 91684
+   },
+   "plate": {
+    "body": "Plate/Body2",
+    "volume_cm3": 5.8587,
+    "area_cm2": 76.087,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -45.208,
+     -36.05,
+     6.043
+    ],
+    "bbox_max_mm": [
+     37.438,
+     36.05,
+     16.356
+    ],
+    "stl": "9k-noknob-091-wired/plate.stl",
+    "step": "9k-noknob-091-wired/plate.step",
+    "stl_bytes": 556384
+   },
+   "bottom": {
+    "body": "Bottom Case/Body1",
+    "volume_cm3": 37.7381,
+    "area_cm2": 182.027,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -48.514,
+     -36.575,
+     -0.3
+    ],
+    "bbox_max_mm": [
+     40.831,
+     36.575,
+     12.637
+    ],
+    "stl": "9k-noknob-091-wired/bottom.stl",
+    "step": "9k-noknob-091-wired/bottom.step",
+    "stl_bytes": 196684
+   }
+  },
+  "skipped_bodies": []
+ },
+ "9k-noknob-091-wireless": {
+  "doc": "Nicepad 9-key MASTER",
+  "config": "Wireless",
+  "orientation": "as modelled, component (native) coordinates, mm; bottom underside lies on -Z",
+  "parts": {
+   "top": {
+    "body": "Top Case/Top Case Thread",
+    "volume_cm3": 35.0954,
+    "area_cm2": 167.408,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -50.282,
+     -38.575,
+     6.203
+    ],
+    "bbox_max_mm": [
+     43.858,
+     38.575,
+     25.382
+    ],
+    "stl": "9k-noknob-091-wireless/top.stl",
+    "step": "9k-noknob-091-wireless/top.step",
+    "stl_bytes": 123784
+   },
+   "oled_retainer": {
+    "body": "Top Case/OLED Retainer",
+    "volume_cm3": 2.3846,
+    "area_cm2": 18.582,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -47.283,
+     -5.05,
+     12.246
+    ],
+    "bbox_max_mm": [
+     -24.632,
+     31.15,
+     20.561
+    ],
+    "stl": "9k-noknob-091-wireless/oled_retainer.stl",
+    "step": "9k-noknob-091-wireless/oled_retainer.step",
+    "stl_bytes": 91684
+   },
+   "plate": {
+    "body": "Plate/Body2",
+    "volume_cm3": 5.8587,
+    "area_cm2": 76.087,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -45.208,
+     -36.05,
+     7.043
+    ],
+    "bbox_max_mm": [
+     37.438,
+     36.05,
+     17.356
+    ],
+    "stl": "9k-noknob-091-wireless/plate.stl",
+    "step": "9k-noknob-091-wireless/plate.step",
+    "stl_bytes": 556384
+   },
+   "bottom": {
+    "body": "Bottom Case/Body1",
+    "volume_cm3": 35.3416,
+    "area_cm2": 196.122,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -48.514,
+     -36.575,
+     -0.3
+    ],
+    "bbox_max_mm": [
+     40.89,
+     36.575,
+     13.636
+    ],
+    "stl": "9k-noknob-091-wireless/bottom.stl",
+    "step": "9k-noknob-091-wireless/bottom.step",
+    "stl_bytes": 561984
+   }
+  },
+  "skipped_bodies": []
+ },
+ "9k-noknob-096-wired": {
+  "doc": "Nicepad 9-key MASTER",
+  "config": "Wired 0.96",
+  "orientation": "as modelled, component (native) coordinates, mm; bottom underside lies on -Z",
+  "parts": {
+   "top": {
+    "body": "Top Case/Top Case Thread",
+    "volume_cm3": 32.4469,
+    "area_cm2": 166.669,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -50.282,
+     -38.575,
+     5.203
+    ],
+    "bbox_max_mm": [
+     43.858,
+     38.575,
+     24.382
+    ],
+    "stl": "9k-noknob-096-wired/top.stl",
+    "step": "9k-noknob-096-wired/top.step",
+    "stl_bytes": 444784
+   },
+   "oled_retainer": {
+    "body": "Top Case/OLED Retainer",
+    "volume_cm3": 2.1455,
+    "area_cm2": 17.56,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -44.688,
+     -2.999,
+     11.025
+    ],
+    "bbox_max_mm": [
+     -20.951,
+     29.801,
+     16.368
+    ],
+    "stl": "9k-noknob-096-wired/oled_retainer.stl",
+    "step": "9k-noknob-096-wired/oled_retainer.step",
+    "stl_bytes": 96284
+   },
+   "plate": {
+    "body": "Plate/Body2",
+    "volume_cm3": 5.8587,
+    "area_cm2": 76.087,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -45.208,
+     -36.05,
+     6.043
+    ],
+    "bbox_max_mm": [
+     37.438,
+     36.05,
+     16.356
+    ],
+    "stl": "9k-noknob-096-wired/plate.stl",
+    "step": "9k-noknob-096-wired/plate.step",
+    "stl_bytes": 556384
+   },
+   "bottom": {
+    "body": "Bottom Case/Body1",
+    "volume_cm3": 37.7381,
+    "area_cm2": 182.027,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -48.514,
+     -36.575,
+     -0.3
+    ],
+    "bbox_max_mm": [
+     40.831,
+     36.575,
+     12.637
+    ],
+    "stl": "9k-noknob-096-wired/bottom.stl",
+    "step": "9k-noknob-096-wired/bottom.step",
+    "stl_bytes": 196684
+   }
+  },
+  "skipped_bodies": []
+ },
+ "9k-noknob-096-wireless": {
+  "doc": "Nicepad 9-key MASTER",
+  "config": "Wireless 0.96",
+  "orientation": "as modelled, component (native) coordinates, mm; bottom underside lies on -Z",
+  "parts": {
+   "top": {
+    "body": "Top Case/Top Case Thread",
+    "volume_cm3": 32.4469,
+    "area_cm2": 166.669,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -50.282,
+     -38.575,
+     6.203
+    ],
+    "bbox_max_mm": [
+     43.858,
+     38.575,
+     25.382
+    ],
+    "stl": "9k-noknob-096-wireless/top.stl",
+    "step": "9k-noknob-096-wireless/top.step",
+    "stl_bytes": 444784
+   },
+   "oled_retainer": {
+    "body": "Top Case/OLED Retainer",
+    "volume_cm3": 2.1455,
+    "area_cm2": 17.56,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -44.688,
+     -2.999,
+     12.025
+    ],
+    "bbox_max_mm": [
+     -20.951,
+     29.801,
+     17.368
+    ],
+    "stl": "9k-noknob-096-wireless/oled_retainer.stl",
+    "step": "9k-noknob-096-wireless/oled_retainer.step",
+    "stl_bytes": 96284
+   },
+   "plate": {
+    "body": "Plate/Body2",
+    "volume_cm3": 5.8587,
+    "area_cm2": 76.087,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -45.208,
+     -36.05,
+     7.043
+    ],
+    "bbox_max_mm": [
+     37.438,
+     36.05,
+     17.356
+    ],
+    "stl": "9k-noknob-096-wireless/plate.stl",
+    "step": "9k-noknob-096-wireless/plate.step",
+    "stl_bytes": 556384
+   },
+   "bottom": {
+    "body": "Bottom Case/Body1",
+    "volume_cm3": 35.3416,
+    "area_cm2": 196.122,
+    "lumps": 1,
+    "shells": 1,
+    "bbox_min_mm": [
+     -48.514,
+     -36.575,
+     -0.3
+    ],
+    "bbox_max_mm": [
+     40.89,
+     36.575,
+     13.636
+    ],
+    "stl": "9k-noknob-096-wireless/bottom.stl",
+    "step": "9k-noknob-096-wireless/bottom.step",
+    "stl_bytes": 561984
+   }
+  },
+  "skipped_bodies": []
+ }
+}
